@@ -7,5 +7,5 @@ Some basic concepts and ideas.
 * [**Beiwe Troubleshooting**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting):
 Common troubleshooting solutions.
 
-* [**mano**](https://github.com/onnela-lab/beiwe/wiki/mano):
+* [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/mano):
 Library for writing applications that interact with the Beiwe Research Platform.
