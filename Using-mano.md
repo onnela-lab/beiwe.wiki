@@ -1,6 +1,6 @@
-The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See the [**mano**](https://github.com/harvard-nrg/mano) library main page for more instructions.
+The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See the [**mano**](https://github.com/harvard-nrg/mano) library main page for more instructions. 
 
-The instructions below are for getting this up and running on Mac OSX and Python 3.
+To use the library you need to set up a virtual Python environment. The instructions below are for getting this up and running on Mac OSX and Python 3.
 
 Installing `pipenv`:
 
