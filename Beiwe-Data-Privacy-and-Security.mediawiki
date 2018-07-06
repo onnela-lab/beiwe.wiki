@@ -16,7 +16,7 @@ Data that is generated without any direct involvement from the subject, such as 
 Data that requires active participation from the subject for its generation, such as surveys and audio samples.
 
 === Supported Data Streams ===
-
+[[File:Types of data collected.jpg|left|thumbnail|700x700px|Data availability based on operating system]]
 
 == Data Anonymity ==
 
@@ -65,4 +65,6 @@ During registration the device is provided with the public half of a 2048 bit RS
 
 Amazon Web Services has released a whitepaper<ref>(<nowiki>http://media.amazonwebservices.com/AWS_HIPAA_Whitepaper_Final.pdf</nowiki>)</ref> describing how EC2 and S3, the two Amazon services Beiwe uses, meet HIPAA compliance standards. Encrypted Beiwe data is stored on the Onnela Lab AWS account, which only Jukka-Pekka Onnela and authorized Onnela Lab staff has login credentials to access. All data connections to the web service hosting the study are negotiated on industry-standard SSL/TLS connections, removing the vulnerability of man-in-the-middle attacks or packet-sniffing data leaks.
 
-
+Below is a visual of the data encryption system including the phones, Amazon servers, and the separation of participant information behind a collaborator’s Firewall (if collaborators choose to store patient information electronically).
+[[File: 469px-Data_Encryption_Visual.jpg|left|thumbnail|Data encryption system including the phones, Amazon servers, and the separation of participant information behind a collaborator’s Firewall (if collaborators choose to store patient information electronically).]]
+<references />
