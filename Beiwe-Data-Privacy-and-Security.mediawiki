@@ -15,8 +15,8 @@ Data that is generated without any direct involvement from the subject, such as 
 === [[Active Data]] ===
 Data that requires active participation from the subject for its generation, such as surveys and audio samples.
 
-=== Supported Data Streams ===
-![Data availability based on operating system](https://github.com/onnela-lab/beiwe/blob/master/images/700px-Types_of_data_collected.jpg)
+=== [[Supported Data Streams]] ===
+
 
 == Data Anonymity ==
 
