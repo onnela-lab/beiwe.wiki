@@ -4,7 +4,7 @@ Welcome to the beiwe wiki!
 * [**Digital phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
 Some basic concepts and ideas.
 
-* [**Beiwe Troubleshooting**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting):
+* [**Beiwe Troubleshooting and FAQs**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting-and-FAQs):
 Common troubleshooting solutions.
 
 * [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/Using-mano):
