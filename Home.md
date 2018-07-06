@@ -4,18 +4,17 @@ Welcome to the beiwe wiki!
 * [**Digital phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
 Some basic concepts and ideas.
 
-* [**Beiwe Troubleshooting and FAQs**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting-and-FAQs):
-Common troubleshooting solutions.
-
-* [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/Using-mano):
-Library for writing applications that interact with the Beiwe Research Platform.
-
 * [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security-Manual):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
 * [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website-Manual):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
+* [**Beiwe Troubleshooting and FAQs**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting-and-FAQs):
+Common troubleshooting solutions.
+
+* [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/Using-mano):
+Library for writing applications that interact with the Beiwe Research Platform.
 
 * [**Passive Data**](https://github.com/onnela-lab/beiwe/wiki/Passive-Data):
 Passive data descriptions, with examples, collected by Beiwe. 
