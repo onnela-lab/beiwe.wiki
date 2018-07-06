@@ -17,7 +17,7 @@ Please immediately change your password to a secure password of your choice by c
 To create or edit a new written survey: 
 # Choose the name of your study from the View Study drop down menu in the top left side of the screen, scroll down under the Patient section and click '''“Create New Survey”''' to create a survey. If you have multiple surveys for a study, they will appear in a list.
 # To add a question to the survey, click the '''“Add Question”''' button at the bottom of the page.
-# To create and edit questions, fill in the appropriate fields in the pop-up, including Question Text, [[Question Type]], and then click the '''“Save”''' button.
+# To create and edit questions, fill in the appropriate fields in the pop-up, including Question Text, Question Type, and then click the '''“Save”''' button.
 # Edit the timing of the surveys by using the scheduling system and clicking the '''“Add Time”''' button to set the time.
 # After any change, click the '''“Save and Deploy”''' button to save the changes.
 
