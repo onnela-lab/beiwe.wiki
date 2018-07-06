@@ -13,3 +13,11 @@ Library for writing applications that interact with the Beiwe Research Platform.
 * [**Beiwe Data Privacy and Security**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
+* [**Passive Data**](https://github.com/onnela-lab/beiwe/wiki/Passive-Data):
+Passive data descriptions, with examples, collected by Beiwe. 
+
+* [**Active Data**](https://github.com/onnela-lab/beiwe/wiki/Active-Data):
+Active data descriptions, with examples, collected by Beiwe. 
+
+* [**Supported Data Streams**](https://github.com/onnela-lab/beiwe/wiki/Supported-Data-Streams):
+Support data steams based on operating system. 
