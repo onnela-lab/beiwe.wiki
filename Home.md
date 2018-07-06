@@ -10,8 +10,12 @@ Common troubleshooting solutions.
 * [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/Using-mano):
 Library for writing applications that interact with the Beiwe Research Platform.
 
-* [**Beiwe Data Privacy and Security**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security):
+* [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security-Manual):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
+
+* [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website-Manual):
+This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
+
 
 * [**Passive Data**](https://github.com/onnela-lab/beiwe/wiki/Passive-Data):
 Passive data descriptions, with examples, collected by Beiwe. 
