@@ -112,7 +112,7 @@ Go to the Download Data page and enter your access key and secret key and select
 
 Click Download Data and a zip of the requested csv files will be created. After downloading data, you will need to refresh the page and re-enter your access and secret keys to download more data. This is how the web page was designed for security purposes.
 
-The format of the data files downloaded will vary by sensor according to the specific data being collected, however, the same metadata is provided for all raw data collected or any event recorded. Specifically, the first two columns for all raw data will provide the Unix timestamp and the UTC time to aid with data analysis. For more information, including an explanation of the sensors and data collected by Beiwe, please see the [[Beiwe Data Privacy and Security]] manual.
+The format of the data files downloaded will vary by sensor according to the specific data being collected, however, the same metadata is provided for all raw data collected or any event recorded. Specifically, the first two columns for all raw data will provide the Unix timestamp and the UTC time to aid with data analysis. For more information, including an explanation of the sensors and data collected by Beiwe, please see the [[Beiwe Data Privacy and Security Manual]].
 
 === Download API ===
-A Beiwe API is also available to download data directly to collaborators’ servers and databases. We recommend the API be used for downloading large amounts of data. Please contact [[Onnela Lab]] for more information.
+A Beiwe API is also available to download data directly to collaborators’ servers and databases. We recommend the API be used for downloading large amounts of data. Please contact the Onnela Lab for more information.
