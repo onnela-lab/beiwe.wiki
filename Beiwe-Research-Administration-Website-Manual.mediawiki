@@ -77,7 +77,20 @@ Each topic has two screens. The first screen is designed to give a one or two se
 After stepping through each of the topics that are populated with text, the “learn more” text is compiled into one document as shown below and is presented to the participant for review and to ask for their consent to join the study.
 
 == Final Checklist before Enrolling Patients ==
-After the IRB is finalized, the study can get underway. Collaborators should meet with the Onnela Lab to ensure the Passive Data Settings are agreed on, for a list of the items that should be provided to the Onnela Lab, visit [[Items to provide to Onnela Lab]].
+After the IRB is finalized, the study can get underway. Collaborators should meet or discuss with the Onnela Lab to ensure the Passive Data Settings are agreed on.
+
+Prior to the kick off of your Beiwe study please provide the following items to the Onnela Lab:
+* Title for Project
+* PI should send team’s names and email addresses that will need access to the Beiwe study
+* Copy of the IRB approval
+* Copy of the IRB materials
+* Text for consent – Android, if applicable
+* Text for consent – Apple, if applicable
+* Text for the app’s “Call My Clinician” button
+* Approximate number of patients/study participants anticipated in study
+* Approximate duration of the study
+* “Allow Data Upload Over Cellular Plan” Setting
+
 
 == Adding Participants to Your Study ==
 Research collaborators will enroll new participants in the study by creating and assigning Beiwe Patient IDs.
