@@ -17,7 +17,7 @@ The app records the phone's accelerometer data, which indicate movement of the p
 | -0.78812
 |}
 
-=== [[GPS Data]] ===
+=== GPS Data ===
 The Beiwe app can record the phone's GPS location in latitude and longitude, as well as the precision of that measure. The GPS is often accurate to within about 10-20 meters. It can be used to construct a map of where a participant traveled and when a participant was at different places, although it cannot identify the mode of travel. The rate of GPS sampling is customizable to each study, or GPS sampling can be disabled for a particular study if GPS data is not part of the research questions/goals.
 {| class="wikitable"
 |timestamp
