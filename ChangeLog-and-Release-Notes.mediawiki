@@ -36,6 +36,18 @@ Other misc fixes and enhancements
 First Beiwe app release on iOS
 == Android ==
 
+==== 5/31/18: Beiwe 2.4.1 Release ====
+1.	Beiwe/Beiwe2 Android 2.4.1 App Update:
+Significant bug fixes were made to the Beiwe Android app to enable it to run more often and to avoid being shut down.  We expect this will significantly reduce the amount of missing data and improve on survey notification delivery.  
+
+The new release name/number is Beiwe 2.4.1.   It is now the standard release that will download from either the Google Play Store or studies.beiwe.org/download – depending on which you’re using.  
+
+Onnela Lab collaborators:  If you have research projects in progress, your study participants will be unaffected by this release as we do not automatically update the app.  Your study participants will continue to run on the previous release, the 2.2.5 Beiwe app version.   If you are in the midst of enrolling study participants and some of your cohort are on the 2.2.5 version while others are on the new 2.4.1 version, the data will remain unchanged so this will be transparent for your study.  
+
+However due to the significant improvements made to data collection, we encourage you to update Android users in your study to the new app if it’s convenient.  To do this, go to studies.beiwe.org/download from the phone’s browser and the app will download automatically.  The user will be prompted “Do you want to install an update to this existing application?” Choose Yes, Open and Install and the update is complete.  
+
+Google Play store Beiwe2 users: In most cases, the 2.4.1 Beiwe2 release will automatically update your installed study participants, depending on the configuration of their phones.  
+
 ==== 4/6/18: Beiwe 2.2.5 Release ====
 Update: Android 8.0 is now supported.  Android 8 and above no longer allows apps to read the Bluetooth MAC Address, which was causing the Beiwe app to hang with a white screen. This is now fixed. The version identifier in the Device Identifiers data stream for Beiwe version 2.2.5 is 24
 
@@ -75,7 +87,9 @@ Android 7 has a new feature that puts all the Beiwe notifications into a folder 
 
 Beiwe was not showing all sent and received SMS and MMS messages.  This problem has been resolved. 
 
-==== 3/15/17: Beiwe 2.1.3 Bug Fixes ====
+==== 3/15/17: Beiwe 2.1.3 ====
+New feature:  Beiwe now supports survey branching
+
 Bug Fix: Fixed a bug in the error reporting code that could cause Beiwe to crash. 
 
 Bug Fix: Fixed issue in which extremely slow network behavior could cause Beiwe to enter a non-responsive state when trying to upload data.
@@ -163,3 +177,27 @@ Behavior: Because Beiwe now automatically restarts itself, users will no longer 
 10/8/15 - Scheduling logic for GPS, Accelerometer, and Wifi has been made more aggressive, especially when recovering from situations where the device is blocked from recording data streams.
 
 9/23/15 - Feature: the Beiwe app is now compatible with the Randomize Survey Questions feature.
+
+== Beiwe Backend ==
+
+==== 5/31/18: Beiwe Release ====
+
+Backend Updates: Onnela Lab collaborators may notice some minor changes to the Beiwe backend web interface.
+
+a.	The Download Data tab has two options now – “Download Raw/Chunked Data” or “Download Processed (Pipeline Output) Data”.  Please use the former “Download Raw/Chunked Data”.  Ignore the second option – that is currently only for Onnela Lab use.
+
+b.	Your study page now shows “Image Surveys” after the normal surveys and audio surveys.  Please ignore this as it isn’t implemented. 
+
+c.	Your study page also now shows “Data Pipeline” after the surveys.  Please ignore this as it is currently only for Onnela Lab use.
+
+In testing the back-end changes, a collaborator noted that the slider option for survey questions now starts at zero while negative numbers were previously allowed.  Other changes you may notice with the new release:
+
+•	The Android app used to present the survey questions in a continuous stream.  Now, to support branching, it provides questions one at a time similar to the iOS app.  
+•	The Android app supports Android operating system version 5 or higher.  Existing study participants with older versions of the operating system will continue to run on the old app.  Please refer to the release note I provided on 2/28 for more information.
+
+==== 2/28/17: Beiwe backend update ====
+Onnela Lab is adding a branching capability to surveys on the Beiwe Research Platform.  This new capability was developed with the support of a collaborator.  The new feature release includes updates to the Beiwe backend where surveys are set up and new Android and iOS apps. 
+
+When collaborators login to the Beiwe backend, you will notice the new functionality when you setup a new survey.   The Beiwe survey branching capability is easy to use and the Beiwe user interface helps guide you in setting up your conditional questions.  We urge you to give it a try!  
+
+•	Survey branching is not compatible with Beiwe’s survey RANDOMIZE feature.  Survey branching will be disabled if the RANDOMIZE option is enabled.  
