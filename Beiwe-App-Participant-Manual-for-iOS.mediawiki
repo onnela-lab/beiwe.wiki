@@ -1,3 +1,7 @@
+==== Download ====
+Beiwe for the iPhone is available from Apple’s App Store. To download, search for Beiwe in the App Store, click the download icon, and enter apple ID password if prompted.  Click open to begin the permissions and optional Consent process.  
+When searching for Beiwe, there will be two versions 'Beiwe' and 'Beiwe2,'for Onnela Lab Collaborations and Beiwe Service center download 'Beiwe,' for open source download 'Beiwe2.' They are both free downloads. 
+
 ==== Login ====
 • To login, you will need to enter the password that you selected at the time when the application was installed and registered in the study at the clinic with the researcher. Then click “Login”.
 
