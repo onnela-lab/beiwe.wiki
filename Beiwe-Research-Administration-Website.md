@@ -117,7 +117,7 @@ streams produce less data simply because they record less frequently.
 This would likely be a worst case scenario as more recently we've been
 limiting the accelerometer data to reduce these numbers.
 
-The Android and Apple iOS phones support different [passive data]
+The Android and Apple iOS phones support different [passive data](https://github.com/onnela-lab/beiwe/wiki/Passive-Data)
 collection items. The Beiwe study settings will be ignored if the phone
 does not support an enabled setting. Thus, if "Phone calls" is enabled,
 this data will only be collected from Android phones since Apple does
