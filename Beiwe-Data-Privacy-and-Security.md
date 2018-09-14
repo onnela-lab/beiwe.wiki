@@ -183,7 +183,7 @@ for that study, and then stored on Amazon S3, an industry-standard
 secure storage platform housed in data centers that are protected by
 armed guards.
 
-Amazon Web Services has released a whitepaper[^1] describing how EC2 and
+Amazon Web Services has released a [whitepaper](https://d1.awsstatic.com/whitepapers/compliance/AWS_HIPAA_Compliance_Whitepaper.pdf) describing how EC2 and
 S3, the two Amazon services Beiwe uses, meet HIPAA compliance standards.
 Encrypted Beiwe data is stored on the Onnela Lab AWS account, which only
 Jukka-Pekka Onnela and authorized Onnela Lab staff has login credentials
@@ -197,6 +197,3 @@ Amazon servers, and the separation of participant information behind a
 collaborator's Firewall (if collaborators choose to store patient
 information electronically).
 
-<references />
-
-[^1]: (https://d1.awsstatic.com/whitepapers/compliance/AWS\_HIPAA\_Compliance\_Whitepaper.pdf)
