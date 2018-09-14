@@ -4,10 +4,10 @@ Welcome to the beiwe wiki!
 * [**Digital phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
 Some basic concepts and ideas.
 
-* [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security-Manual):
+* [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
-* [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website-Manual):
+* [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
 * [**Beiwe App Participant Manual for Android**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-App-Participant-Manual-for-Android):
