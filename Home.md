@@ -10,7 +10,7 @@ This manual reviews types of data collected and security measures in place on th
 * [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
-* [**Beiwe App Participant Manual for Android**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-App-Participant-Manual-for-Android):
+* [**Beiwe App Participant Manual for Android**](https://github.com/onnela-lab/beiwe/wiki/Android-Beiwe-App-Participant-Manual):
 This manual is for the installation and use of the Beiwe Android app. 
 
 * [**Beiwe App Participant Manual for iOS**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-App-Participant-Manual-for-iOS):
