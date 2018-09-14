@@ -268,7 +268,7 @@ provided for all raw data collected or any event recorded. Specifically,
 the first two columns for all raw data will provide the Unix timestamp
 and the UTC time to aid with data analysis. For more information,
 including an explanation of the sensors and data collected by Beiwe,
-please see the [Beiwe Data Privacy and Security Manual].
+please see the [Beiwe Data Privacy and Security].
 
 ### Download API
 
