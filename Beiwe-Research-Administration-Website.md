@@ -137,7 +137,7 @@ different providers for their cell phone plans and each provider offers
 different terms for their data plans and tend to change the terms
 frequently.
 
-  [passive data]: passive_data "wikilink"
+
 Consent via Apps
 ----------------
 
