@@ -268,7 +268,7 @@ provided for all raw data collected or any event recorded. Specifically,
 the first two columns for all raw data will provide the Unix timestamp
 and the UTC time to aid with data analysis. For more information,
 including an explanation of the sensors and data collected by Beiwe,
-please see the [Beiwe Data Privacy and Security].
+please see [Beiwe Data Privacy and Security].
 
 ### Download API
 
@@ -277,5 +277,5 @@ collaborators' servers and databases. We recommend the API be used for
 downloading large amounts of data. Please contact the Onnela Lab for
 more information.
 
-  [Beiwe Data Privacy and Security Manual]: Beiwe_Data_Privacy_and_Security_Manual
+  [Beiwe Data Privacy and Security]: Beiwe_Data_Privacy_and_Security
     "wikilink"
