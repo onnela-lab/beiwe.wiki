@@ -24,7 +24,7 @@ Key security aspects of the Beiwe Research Platform
 Types of Data Collected
 -----------------------
 
-### [Passive Data (https://github.com/onnela-lab/beiwe/wiki/Passive-Data)]
+### [[Passive Data (https://github.com/onnela-lab/beiwe/wiki/Passive-Data)]
 
 Data that is generated without any direct involvement from the subject,
 such as GPS data and accelerometer data.
