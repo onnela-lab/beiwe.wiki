@@ -13,7 +13,7 @@ This manual reviews types of data collected and security measures in place on th
 * [**Beiwe App Participant Manual for Android**](https://github.com/onnela-lab/beiwe/wiki/Android-Beiwe-App-Participant-Manual):
 This manual is for the installation and use of the Beiwe Android app. 
 
-* [**Beiwe App Participant Manual for iOS**](https://github.com/onnela-lab/beiwe/wiki/FAQs-and-Beiwe-Troubleshooting):
+* [**Beiwe App Participant Manual for iOS**](https://github.com/onnela-lab/beiwe/wiki/iOS-Beiwe-App-Participant-Manual):
 This manual is for the installation and use of the Beiwe iOS app. 
 
 * [**Release Notes and ChangeLog**](https://github.com/onnela-lab/beiwe/wiki/Release-Notes-and-Changelog)
@@ -21,7 +21,7 @@ This manual is for the installation and use of the Beiwe iOS app.
 * [**Summary Statistics**](https://github.com/onnela-lab/beiwe/wiki/Summary-Statistics):
 Summary statistics examples and descriptions. 
 
-* [**Beiwe Troubleshooting and FAQs**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Troubleshooting-and-FAQs):
+* [**Beiwe Troubleshooting and FAQs**](https://github.com/onnela-lab/beiwe/wiki/FAQs-and-Beiwe-Troubleshooting):
 Common troubleshooting solutions.
 
 * [**Using mano**](https://github.com/onnela-lab/beiwe/wiki/Using-mano):
