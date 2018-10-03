@@ -214,6 +214,7 @@ Adding Participants to Your Study
 
 Research collaborators will enroll new participants in the study by
 creating and assigning Beiwe Patient IDs.You have the option to create on new patient ID or many. 
+
 **To create one patient ID:**
 1. Click the **"Add New Patient"** button on the study screen, and a new 8-character Beiwe ID and temporary password will be generated at the top of the screen.
 2. The new Beiwe ID and temporary password should be given to a study participant to be used when they register for your study from the Beiwe app on their phone.
