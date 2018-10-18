@@ -111,6 +111,9 @@ identifiers file to which iphone a user has is\"
 device is located in the Settings app on the \"General -\> About\"
 screen under \"Model\".)
 
+### I just got a "Forbidden" error when downloading data
+This is the "catch all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Key.
+
 ### Additional Questions
 
 If you have additional questions that aren\'t addressed here, please
