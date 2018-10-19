@@ -194,5 +194,5 @@ Below is a visual of the data encryption system including the phones,
 Amazon servers, and the separation of participant information behind a
 collaborator's Firewall (if collaborators choose to store patient
 information electronically).
-![sdfsfdsdf](https://raw.githubusercontent.com/onnela-lab/beiwe/master/images/Beiwe%20data%20flow.png)
+![](https://raw.githubusercontent.com/onnela-lab/beiwe/master/images/Beiwe%20data%20flow.png)
 
