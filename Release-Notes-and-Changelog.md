@@ -360,6 +360,16 @@ Survey Questions feature.
 
 Beiwe Backend
 -------------
+#### 10/30/18: SSH key warning resolved, Beiwe cluster deployment launch script fix 
+
+An unused SSH key initiated a github warning in the beiwe-backend repo so this was addressed. GitHub automatically deactivated the SSH key. 
+
+The SSH key was included in the beiwe-backend repo as part of the launch script for setting up a Beiwe cluster deployment. That key only gave someone permission to copy the beiwe-backend repository.  Since the repository is now public and you no longer need a key to copy the code, the SSH key was removed from the cluster deployment launch script.  Note that the key still exists in the repository's Git history, even though it's not in the current version of the code.  The launch script was updated to run without the key.
+
+Several other updates were made in the cluster deployment script so it runs to completion and properly sets up the cluster deployment, including:
+1. Fixed the failure to find a Postgres RDS database (https://github.com/onnela-lab/beiwe-backend/issues/42).  This issue arose because AWS added more database types since we first wrote the launch script.
+2. Fixed an issue which had prevented the Celery task queue from properly running the data batching process (which prevents raw data from being available for download).  
+3. Fixed several other minor configuration problems and improved the testing framework for the cluster deployment launch script, which should make it significantly faster for to maintain.
 
 #### 5/31/18: Beiwe Release
 
