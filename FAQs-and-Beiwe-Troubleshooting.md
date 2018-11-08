@@ -115,7 +115,7 @@ screen under \"Model\".)
 This is the "catch all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Key.
 
 ### Is there an automated way to download data from the backend?  
-The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [**Using-mano**] (https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
+The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
 
 ### Additional Questions
 
