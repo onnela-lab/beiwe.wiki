@@ -26,6 +26,9 @@ Beiwe can be configured with a message that is supplied after completing each su
 |
 |present
 |}
+
+The last column 'Event' gives information about what occurred at that time. There are several different options that can be here: present (the survey question was presented to the user), changed (the user selected an answer – can be an original answer or can be a change from a previous answer), unpresent (the subject clicked next/submit on the survey question) and submitted (they submitted the survey).
+
 {| class="wikitable"
 |+Survey Answers
 |question id
