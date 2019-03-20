@@ -14,9 +14,9 @@ Key security aspects of the Beiwe Research Platform
     form.
 -   Audio recordings (voice surveys) will be encrypted once recording is
     complete.
--   Indirect identifiers (telephone numbers and IP addresses) will be
-    hashed using an industry recognized strong hashing algorithm, which
-    renders all data unidentifiable.
+-   Indirect identifiers (telephone numbers and MAC addresses) are 
+    permanently anonymized using industry recognized industry recognized 
+    encryption techniques which renders all data unidentifiable.
 -   No identifiable data will be stored on the mobile device. All
     identifiers, except audio recordings (voice surveys), will be
     rendered innocuous by hashing.
