@@ -21,7 +21,7 @@ Key security aspects of the Beiwe Research Platform
     are rendered innocuous using an encryption scheme whereby every phone 
     generates its own unique cryptographic code during the Beiwe registration
     process, and then uses that code to permanently encrypt the phone numbers
-    and MAC addresses collected by Beiwe. 
+    and MAC addresses if collected by Beiwe. 
 
 Types of Data Collected
 -----------------------
