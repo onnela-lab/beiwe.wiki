@@ -15,8 +15,8 @@ Key security aspects of the Beiwe Research Platform
 -   Audio recordings (voice surveys) will be encrypted once recording is
     complete.
 -   Indirect identifiers (telephone numbers and MAC addresses) are 
-    permanently anonymized using industry recognized industry recognized 
-    encryption techniques which renders all data unidentifiable.
+    permanently anonymized using industry recognized encryption techniques
+    which renders all data unidentifiable.
 -   No identifiable data will be stored on the mobile device. All
     identifiers, except audio recordings (voice surveys), will be
     rendered innocuous by hashing.
