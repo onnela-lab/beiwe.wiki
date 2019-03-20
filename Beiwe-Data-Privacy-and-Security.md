@@ -55,8 +55,8 @@ connected only to that ID.
 ### Other Data Anonymity
 
 If collected, these four types of data are encrypted by Beiwe using the
-industry-standard PBKDF2 and SHA-256 algorithms to permanently anonymize
-them by replacing them with a surrogate key.:
+industry-standard PBKDF2 protocol and SHA-256 algorithm to permanently 
+anonymize the data by replacing them with surrogate keys.:
 
 -   Phone numbers of incoming and outgoing phone calls
 -   Phone numbers of incoming and outgoing text messages
