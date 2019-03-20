@@ -22,9 +22,6 @@ Key security aspects of the Beiwe Research Platform
     generates its own unique cryptographic code during the Beiwe registration
     process, and then uses that code to permanently encrypt the phone numbers
     and MAC addresses collected by Beiwe. 
--   The only data stream that may contain identifiable information are the 
-    audio recordings which cannot be anonymized; however all data, including 
-    the audio recordings, are encrypted. 
 
 Types of Data Collected
 -----------------------
