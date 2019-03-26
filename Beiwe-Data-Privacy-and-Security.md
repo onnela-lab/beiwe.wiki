@@ -61,7 +61,7 @@ anonymize the data by replacing them with surrogate keys.:
 -   MAC addresses of nearby Bluetooth devices
 
 Encrypting these data means that each phone number and MAC address gets
-turned into a string of 64-character random numbers and letters, but a
+turned into a string of 88-character random numbers and letters, but a
 certain phone number always gets transformed into the same random
 string. 
 
