@@ -1,6 +1,14 @@
+Current Beiwe app versions:
+---
+App Name  |   	OS|	App Version|	Downloadable from |	Notes
+--- | --- | ---: | --- | ---
+Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to studies.beiwe.org
+Beiwe2 | iOS | 1.5 | Apple App Store | For open source users to connect to their own servers
+Beiwe | Android | 2.4.1 | https://studies.beiwe.org/download | Automatically connects study participants to studies.beiwe.org
+Beiwe2 | Android | 2.5 | Google Play Store | For open source users to connect to their own servers
+
 iOS
 ---
-
 #### 12/18/17: Beiwe 1.3 Release
 
 iOS 11 is now supported
@@ -364,9 +372,11 @@ Beiwe2 Apps
 Beiwe2 apps were released for open source users and now are available on the Apple App Store for iOS study participants and Google Play Store for Android study participants.  The only difference in the Beiwe and Beiwe2 apps should be that Beiwe2 apps add a new `Study Server` field on the registration screen so that open source users can connect the study participant to their own server. 
 
 ### iOS
+#### 1/7/19: Beiwe2 1.5.0 Release
 
-#### 1/19: Beiwe2 1.5.0 Release
-The main change is to allow researchers to enable GPS fuzzing to anonymize participants actual GPS location so that GPS information is no longer identifyable in research studies.
+New feature allows researchers to enable GPS fuzzing to conceal participants actual GPS location so that GPS information is no longer identifyable in research studies.
+
+Studies can now be configured to remove the "Call My Clinician" and "Call Research Assistant" from the app
 
 #### 12/18/17: Beiwe2 1.3.0 Release - First Beiwe2 release on the Apple App Store.  Please see information above for this release
 
@@ -382,6 +392,12 @@ Note:  Onnela Lab is negotiating with Google to be able to return support for ph
 
 Beiwe Backend
 -------------
+#### 1/7/19
+Added two new toggles to the App Settings page for when new studies are created to let researchers:
+
+* enable or remove the "Call My Clinician" button and the "Call Research Assistant" button (on the Forgot Password screen) from apps for a study.  The default (which would be applied to all current studies) is to enable these buttons (no change to the current app).
+* enable a Fuzz GPS feature so when a phone enrolls in a study the GPS data is anonymized and the study participants actual GPS location is concealed. The Fuzz GPS feature generates a random latitude offset and a random longitude offset.  Then, any time it records GPS coordinates, it adds these constant offsets. This means that for any study participant, you still have their complete movement trace, but you don't know their actual starting point (or true coordinates at any time). The random longitude offset can be anywhere between -180 and +180 degrees. The random latitude offset can be anywhere between -1 and +1 degree. Fuzz GPS is disabled by default (and disabled for all current studies that don't have the toggle). If Fuzz GPS is off, there's no change in how phones record GPS data. If Fuzz GPS is on for a study, GPS coordinates are anonymized.
+
 #### 10/30/18: SSH key warning resolved, Beiwe cluster deployment launch script fix 
 
 An unused SSH key initiated a github warning in the beiwe-backend repo so this was addressed. GitHub automatically deactivated the SSH key. 
