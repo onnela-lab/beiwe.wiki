@@ -93,6 +93,21 @@ Have your study participants choose a password that they will remember
 and one that doesn\'t use any characters near the back key or the space
 bar as these commonly cause trouble on the small keyboards.
 
+### If a study participant changes phones, or if they need to uninstall/reinstall Beiwe on the same phone, should they use the same PID or should we assign them a new one?  
+
+Study participants can re-enroll with the same PID and then enter their own password three times when registering – in the temporary, new, and confirm password fields.
+
+If the user is unenrolling/re-enrolling on the same Android phone, we suggest using extra caution to make sure the app fully is removed before re-enrolling. To do this, from the phone's Setting button, choose Applications then Application Manager then choose Beiwe. You will see two buttons "force stop" and "uninstall". "Force stop" seems to clean things up best. Press that first before pressing the uninstall.  Then restart the phone before re-installing the Beiwe app.
+
+Recap:
+Settings --> Applications --> Application Manager --> Beiwe --> Force stop --> Uninstall --> Restart the phone.
+
+### What is the "Sorry, either your Study URL. your User ID, or your Temporary password is incorrect." error when re-registering a study participant?
+
+This indicates a typo in one of the fields -- a typical situation on smartphones. A few common problems are:
+* When a study participant enters their Patient/User ID (PID) Android phones sometimes remember the PID and offers it in the spell-check area.  If they choose the PID, an extra space is often appended at the end of the PID which then needs to be removed.
+* Since the study participant is entering their current password three times when re-enrolling (in the temporary, new, and confirm password fields) just double check as a fail safe, that all three entries are the same length when finished.  (they just show up as dashes). 
+
 ### What is the identifiers file?
 
 The Identifiers file is created when a Beiwe study participant is
@@ -117,8 +132,14 @@ This is the "catch all" error. It's usually a sign that you put your Access or S
 ### Is there an automated way to download data from the backend?  
 The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
 
-### Additional Questions
+### Additional Questions - Onnela Lab Collaborators
 
 If you have additional questions that aren\'t addressed here, please
 email Onnela Lab Research Assistant, Kenzie Carlson at
 kcarlson\@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on phone, patient ID and study name.
+
+## OPEN SOURCE Q&A
+
+### Excessive Sentry errors from an Android PID - It looks like somehow the Android app lost its encryption key (maybe something broke during installation, or maybe they deleted the key afterwards), and it keeps trying to write data, crashing, restarting, trying to write data, and crashing again.
+
+Ask participant to uninstall and reinstall their app.  There's no need to assign a new patient ID; just the act of uninstalling and reinstalling (with the same patient ID) should generate a new encryption key for them.
