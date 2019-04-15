@@ -2,9 +2,9 @@ Current Beiwe app versions:
 ---
 App Name  |   	OS|	App Version|	Downloadable from |	Notes
 --- | --- | ---: | --- | ---
-Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to studies.beiwe.org
+Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend
 Beiwe2 | iOS | 1.5 | Apple App Store | For open source users to connect to their own servers
-Beiwe | Android | 2.4.1 | https://studies.beiwe.org/download | Automatically connects study participants to studies.beiwe.org
+Beiwe | Android | 2.4.1 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend
 Beiwe2 | Android | 2.5 | Google Play Store | For open source users to connect to their own servers
 
 iOS
@@ -378,7 +378,9 @@ New feature allows researchers to enable GPS fuzzing to conceal participants act
 
 Studies can now be configured to remove the "Call My Clinician" and "Call Research Assistant" from the app
 
-#### 12/18/17: Beiwe2 1.3.0 Release - First Beiwe2 release on the Apple App Store.  Please see information above for this release
+#### 12/18/17: Beiwe2 1.3.0 Release 
+
+First Beiwe2 release on the Apple App Store.  Please see information above for Beiwe 1.30.0 release
 
 ### Android
 
