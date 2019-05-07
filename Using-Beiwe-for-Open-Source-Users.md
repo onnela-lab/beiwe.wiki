@@ -6,4 +6,6 @@ https://www.dropbox.com/s/qvm9es35jtg8que/Beiwe%20Study%20Creation_2019.mov?dl=0
 
 ## Sample Study Settings 
 
-![Beiwe study setup](https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG?dl=0)
+![](https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG?dl=0)
+
+https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG?dl=0
