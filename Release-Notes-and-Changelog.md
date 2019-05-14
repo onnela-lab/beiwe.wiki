@@ -385,9 +385,9 @@ First Beiwe2 release on the Apple App Store.  Please see information above for B
 ### Android
 
 #### 3/9/19: Beiwe2 2.5
-Google Play Store version of the app no longer uses phone call and SMS/MMS logs.
-Allows Markdown URL links to be clickable
-Switches to App Bundle for slightly smaller app download size
+* Google Play Store version of the app no longer uses phone call and SMS/MMS logs.
+* Allows Markdown URL links to be clickable
+* Switches to App Bundle for slightly smaller app download size
 Note:  Onnela Lab is negotiating with Google to be able to return support for phone call and SMS/MMS logs into the Beiwe2 app
 
 #### 5/31/18: Beiwe2 2.4.1 Release - First Beiwe2 release on the Google Play Store.  Please see information above for this release
