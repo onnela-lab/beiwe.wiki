@@ -132,6 +132,19 @@ This is the "catch all" error. It's usually a sign that you put your Access or S
 ### Is there an automated way to download data from the backend?  
 The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
 
+### If Beiwe sends a participant a survey but the person doesn’t respond, how can we find the time the survey was sent?
+The iOS and Android Beiwe apps handle this information differently.  
+
+Beiwe iOS reports this in the Survey Timings file.  The file includes the UTC time and the event column there reports “notified”, “present”, “unpresent”, “submit” or “expired”.  If you send a survey every Monday at 9am, for example, it will show this as “notified” at 9am Monday (or whenever it’s delivered).  If the subject never takes the survey, the following Monday at 9am it will post an “expired” event which will then be followed by the current Monday survey with a new “notified”.  Once the participant takes the survey, the event column reports “present” for each question in the survey and then “unpresent” when the participant moves on to the next question.  Finally, the event column reports “submitted” once a survey is submitted.
+
+On the other hand, the survey timings file for an android user reports when a survey is opened by the participant:  
+1.53E+12	2018-05-31T17:25:53.397	Survey first rendered and displayed to user	zOV1tjt9EaaWForrnTHMnmhR
+
+However, when the Android app displays a survey notification on the phone (ie 9am Monday if on the same study), it doesn't log that event in a Survey Timings file.  Instead, it logs that event to the app_log file.  It's not very human-readable, but when the app showed a notification for a survey with the ID string EWQckZvokbnp63UJHHfhzhGT, it also wrote the following line to the app_log file:
+
+Received Broadcast: Intent { act=EWQckZvokbnp63UJHHfhzhGT flg=0x14 launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 } bqHint=1 (has extras) }
+
+
 ### Additional Questions - Onnela Lab Collaborators
 
 If you have additional questions that aren\'t addressed here, please
