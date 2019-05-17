@@ -253,7 +253,7 @@ your saved credentials.
 
 ### Download Data Tab
 
-Go to the Download Data page and enter your access key and secret key
+In the Download Data tab, choose Download Raw/Chunked Data and enter your access key and secret key
 and select the study, patient ID, data streams, and date ranges desired.
 Use CtrA (control all) to select all data types for a particular patient
 ID. The End Date and Time will default to the current date if not
@@ -271,6 +271,8 @@ the first two columns for all raw data will provide the Unix timestamp
 and the UTC time to aid with data analysis. For more information,
 including an explanation of the sensors and data collected by Beiwe,
 please see [Beiwe Data Privacy and Security](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security).
+
+Note : The Download Data tab has two options: “Download Raw/Chunked Data” or “Download Processed (Pipeline Output) Data”.  Please use the former “Download Raw/Chunked Data”.  The second option is currently only for Onnela Lab use.
 
 ### Download API
 
