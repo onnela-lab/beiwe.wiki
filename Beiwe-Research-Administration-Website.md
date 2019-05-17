@@ -253,10 +253,10 @@ your saved credentials.
 
 ### Download Data Tab
 
-In the Download Data tab, choose Download Raw/Chunked Data and enter your access key and secret key
-and select the study, patient ID, data streams, and date ranges desired.
-Use CtrA (control all) to select all data types for a particular patient
-ID. The End Date and Time will default to the current date if not
+Log into the Beiwe backend. Under the Download Data tab, choose Download Raw/Chunked 
+Data and enter your access key and secret key and select the study, patient ID, 
+data streams, and date ranges desired. Use CtrA (control all) to select all data types 
+for a particular patient ID. The End Date and Time will default to the current date if not
 entered.
 
 Click Download Data and a zip of the requested csv files will be
@@ -270,13 +270,14 @@ provided for all raw data collected or any event recorded. Specifically,
 the first two columns for all raw data will provide the Unix timestamp
 and the UTC time to aid with data analysis. For more information,
 including an explanation of the sensors and data collected by Beiwe,
-please see [Beiwe Data Privacy and Security](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security).
+please see [Beiwe Data Privacy and Security](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security) and [Beiwe Passive Data](https://github.com/onnela-lab/beiwe/wiki/Passive-Data).
 
-Note : The Download Data tab has two options: “Download Raw/Chunked Data” or “Download Processed (Pipeline Output) Data”.  Please use the former “Download Raw/Chunked Data”.  The second option is currently only for Onnela Lab use.
+We recommend downloading 1GB of data or less at a time.  If your computer times out or the download doesn't complete, try downloading less data.  Note, while the amount of data depends on your study settings, the typical Onnela Lab study settings generates approximately 1GB of raw data per subject-month.
+
+Note : The Download Data tab has two options: “Download Raw/Chunked Data” or “Download Processed (Pipeline Output) Data”.  Please use the former “Download Raw/Chunked Data”.  The second option is currently only for Onnela Lab use.  Open source users can find more information [here.](https://github.com/onnela-lab/beiwe-backend/wiki/Data-Analysis-Pipeline-setup-and-update-instructions)
 
 ### Download API
 
 A Beiwe API is also available to download data directly to
 collaborators' servers and databases. We recommend the API be used for
-downloading large amounts of data. Please contact the Onnela Lab for
-more information.
+downloading large amounts of data. More information is available [here:](https://github.com/onnela-lab/beiwe/wiki/Using-mano).
