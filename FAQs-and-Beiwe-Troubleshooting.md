@@ -1,3 +1,10 @@
+### How easy/customizable are Beiwe surveys to configure and use?
+Surveys are very easy to set up in the Beiwe backend.  Beiwe supports three question types: Informational Text, Slider, Radio Button, Checkbox, Free Response (Numeric, single-line text, multi-line text). Beiwe also supports survey branching. The calendar for survey delivery is very basic – day/time is configurable for a survey via a pop-up time picker.  Three other configurable items are available for surveys:
+1.	Show survey immediately after registration. 
+2.	Randomize which questions are displayed each time the participant takes a survey. This also randomizes the order in which the questions are displayed. It also causes the survey to ignore all question display logic so that all questions have an equal chance of appearing.  How many questions are displayed of the total available questions is configurable.
+3.	Randomize without replacement, i.e., on each survey, only display questions that haven't appeared yet on a previous survey, until all questions have appeared in a survey, and then start over
+Note: Survey branching is not compatible with Beiwe's survey RANDOMIZE feature. Survey branching will be disabled if the RANDOMIZE option is enabled.
+
 ### Why is our subject getting a "Can't Open File" error during installation?
 
 Sometimes Android saves the .apk file such that it can't be accessed on
@@ -93,11 +100,11 @@ Have your study participants choose a password that they will remember
 and one that doesn\'t use any characters near the back key or the space
 bar as these commonly cause trouble on the small keyboards.
 
-### If a study participant changes phones, or if they need to uninstall/reinstall Beiwe on the same phone, should they use the same PID or should we assign them a new one?  
+### If a study participant changes phones, or if they need to uninstall/reinstall Beiwe on the same phone, should they use the same Patient ID (PID) or should we assign them a new one?  
 
-Study participants can re-enroll with the same PID and then enter their own password three times when registering – in the temporary, new, and confirm password fields.
+Study participants can re-enroll with the same PID. However, from the Beiwe backend you must first use the "Un-Register Smartphone" button next to the appropriate Patient ID, so that Beiwe doesn't return an error "PID already in use". When re-registering with the existing PID, the study participant then must enter their own/existing password three times – in the temporary, new, and confirm password fields.  If there's a problem with the password, it's also an option to use the "reset password" button to receive a new temporary password.
 
-If the user is unenrolling/re-enrolling on the same Android phone, we suggest using extra caution to make sure the app fully is removed before re-enrolling. To do this, from the phone's Setting button, choose Applications then Application Manager then choose Beiwe. You will see two buttons "force stop" and "uninstall". "Force stop" seems to clean things up best. Press that first before pressing the uninstall.  Then restart the phone before re-installing the Beiwe app.
+If the user is unenrolling/re-enrolling on the same Android phone, we suggest using extra caution to make sure the app is fully removed before re-enrolling. To do this, from the phone's Setting button, choose Applications then Application Manager then choose Beiwe. You will see two buttons "force stop" and "uninstall". "Force stop" seems to clean things up best. Press that first before pressing the uninstall.  Then restart the phone before re-installing the Beiwe app.
 
 Recap:
 Settings --> Applications --> Application Manager --> Beiwe --> Force stop --> Uninstall --> Restart the phone.
@@ -127,7 +134,7 @@ device is located in the Settings app on the \"General -\> About\"
 screen under \"Model\".)
 
 ### I just got a "Forbidden" error when downloading data
-This is the "catch all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Key.
+This is the "catch all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Keys.
 
 ### Is there an automated way to download data from the backend?  
 The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
@@ -153,6 +160,10 @@ kcarlson\@hsph.harvard.edu. When emailing please provide the following informati
 
 ## OPEN SOURCE Q&A
 
-### Excessive Sentry errors from an Android PID - It looks like somehow the Android app lost its encryption key (maybe something broke during installation, or maybe they deleted the key afterwards), and it keeps trying to write data, crashing, restarting, trying to write data, and crashing again.
+### Excessive Sentry errors from an Android PID 
 
-Ask participant to uninstall and reinstall their app.  There's no need to assign a new patient ID; just the act of uninstalling and reinstalling (with the same patient ID) should generate a new encryption key for them.
+We saw this when a study was configured incorrectly. On the Beiwe backend, the wifi data stream was mistakenly set to a frequency of 0 seconds, causing the device to generate literally hundreds of thousands of wifi log files.  It looks like  the Android app somehow lost its encryption key (maybe something broke during installation), and it keeps trying to write data, crashing, restarting, trying to write data, and crashing again.
+
+Fix the study in the backend (the default frequency for collecting wifi logs, for instance, is every 900 seconds).  Ask any enrolled study participants to uninstall and reinstall their apps and re-register since the survey settings are set permanently when a study participant registers.  
+
+There's no need to assign a new patient ID; just the act of uninstalling and reinstalling (with the same patient ID) should generate a new encryption key for them.
