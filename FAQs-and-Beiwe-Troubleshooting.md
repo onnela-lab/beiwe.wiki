@@ -159,7 +159,7 @@ Received Broadcast: Intent { act=EWQckZvokbnp63UJHHfhzhGT flg=0x14 launchParam=M
 ### Additional Questions - Onnela Lab Collaborators
 
 If you have additional questions that aren\'t addressed here, please
-email Onnela Lab Research Assistant, Kenzie Carlson at
+email Onnela Lab Research Coordinator, Kenzie Carlson at
 kcarlson\@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on phone, patient ID and study name.
 
 ## OPEN SOURCE Q&A
