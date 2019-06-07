@@ -139,6 +139,10 @@ This is the "catch all" error. It's usually a sign that you put your Access or S
 ### Is there an automated way to download data from the backend?  
 The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
 
+### How much data can I download at once from the Beiwe "Data Download" tab?
+
+We recommend downloading 1GB of data or less at a time. If your computer times out or the download doesn't complete, try downloading less data. Note, while the amount of data collected depends on your study settings, the typical Onnela Lab study settings generates approximately 1GB of raw data per subject-month.
+
 ### If Beiwe sends a participant a survey but the person doesn’t respond, how can we find the time the survey was sent?
 The iOS and Android Beiwe apps handle this information differently.  
 
