@@ -109,11 +109,13 @@ If the user is unenrolling/re-enrolling on the same Android phone, we suggest us
 Recap:
 Settings --> Applications --> Application Manager --> Beiwe --> Force stop --> Uninstall --> Restart the phone.
 
-### What is the "Sorry, either your Study URL. your User ID, or your Temporary password is incorrect." error when re-registering a study participant?
+### What is the error "Sorry, either your Study URL. your User ID, or your Temporary password is incorrect." when registering a study participant?
 
-This indicates a typo in one of the fields -- a typical situation on smartphones. A few common problems are:
-* When a study participant enters their Patient/User ID (PID) Android phones sometimes remember the PID and offers it in the spell-check area.  If they choose the PID, an extra space is often appended at the end of the PID which then needs to be removed.
-* Since the study participant is entering their current password three times when re-enrolling (in the temporary, new, and confirm password fields) just double check as a fail safe, that all three entries are the same length when finished.  (they just show up as dashes). 
+This indicates a typo in one of the fields -- a typical situation on smartphones. 
+
+Other common problems are:
+* When re-registering a study participant in a study due to a new phone or to change the passive data settings on their phone, when they enter their Patient/User ID (PID), Android phones sometimes remember the PID and offers it in the spell-check area.  If they choose the PID, an extra space is often appended at the end of the PID which then needs to be removed.
+* When re-enrolling in a study, since the study participant is entering their current password three times (in the temporary, new, and confirm password fields), just double check as a fail safe, that all three entries are the same length when finished (they just show up as dashes).  This is an indication that the password was typed correctly all three times.   
 
 ### What is the identifiers file?
 
@@ -148,13 +150,23 @@ The iOS and Android Beiwe apps handle this information differently.
 
 Beiwe iOS reports this in the Survey Timings file.  The file includes the UTC time and the event column there reports “notified”, “present”, “unpresent”, “submit” or “expired”.  If you send a survey every Monday at 9am, for example, it will show this as “notified” at 9am Monday (or whenever it’s delivered).  If the subject never takes the survey, the following Monday at 9am it will post an “expired” event which will then be followed by the current Monday survey with a new “notified”.  Once the participant takes the survey, the event column reports “present” for each question in the survey and then “unpresent” when the participant moves on to the next question.  Finally, the event column reports “submitted” once a survey is submitted.
 
-On the other hand, the survey timings file for an android user reports when a survey is opened by the participant:  
+On the other hand, the survey timings file for an Android user reports when a survey is opened by the participant:  
 1.53E+12	2018-05-31T17:25:53.397	Survey first rendered and displayed to user	zOV1tjt9EaaWForrnTHMnmhR
 
 However, when the Android app displays a survey notification on the phone (ie 9am Monday if on the same study), it doesn't log that event in a Survey Timings file.  Instead, it logs that event to the app_log file.  It's not very human-readable, but when the app showed a notification for a survey with the ID string EWQckZvokbnp63UJHHfhzhGT, it also wrote the following line to the app_log file:
 
 Received Broadcast: Intent { act=EWQckZvokbnp63UJHHfhzhGT flg=0x14 launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 } bqHint=1 (has extras) }
 
+### How do we analyse the Beiwe raw data? 
+
+A list of Beiwe summary statistics is here:  https://github.com/onnela-lab/beiwe/wiki/Summary-Statistics. 
+The available code for summary stats is here:  https://github.com/onnela-lab/Beiwe-Analysis. 
+
+As an example, the following link is to the primary GPS summary script.
+
+https://github.com/onnela-lab/Beiwe-Analysis/blob/master/Processing/gps_summary_statistics_example_code.R
+
+This script takes the raw downloaded GPS data from the Beiwe portal site, imputes missing location information, and then computes daily summary statistics. It is well commented, so this is a good place to start. 
 
 ### Additional Questions - Onnela Lab Collaborators
 
