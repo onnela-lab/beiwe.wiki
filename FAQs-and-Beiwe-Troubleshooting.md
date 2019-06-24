@@ -203,3 +203,7 @@ We saw this when a study was configured incorrectly. On the Beiwe backend, the w
 Fix the study in the backend (the default frequency for collecting wifi logs, for instance, is every 900 seconds).  Ask any enrolled study participants to uninstall and reinstall their apps and re-register since the survey settings are set permanently when a study participant registers.  
 
 There's no need to assign a new patient ID; just the act of uninstalling and reinstalling (with the same patient ID) should generate a new encryption key for them.
+
+### Where's the documentation for the Beiwe ios_log file?
+
+https://github.com/onnela-lab/beiwe-ios/wiki
