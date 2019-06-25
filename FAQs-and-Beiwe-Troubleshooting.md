@@ -190,9 +190,11 @@ This is not currently implemented but it has been added to our feature request l
 
 ### Additional Questions - Onnela Lab Collaborators
 
-If you have additional questions that aren\'t addressed here, please
+If you have additional questions that aren\'t addressed here, Onnela Lab collaborators can
 email Onnela Lab Research Coordinator, Kenzie Carlson at
-kcarlson\@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on phone, patient ID and study name.
+kcarlson\@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on phone, patient ID and study name. 
+
+The Onnela Lab does not support the open source software but makes it available for your use. Some open source users have found support by using the github issues feature for questions in the appropriate github repository.
 
 ## OPEN SOURCE Q&A
 
