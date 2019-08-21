@@ -24,6 +24,8 @@ from Unknown Sources" on the phone. If you run into any issues please direct to 
 time when the application was installed and registered in the study at
 the clinic with the researcher. Then click "Login".
 
+• If you are asked for a server, please enter: studies.beiwe.org
+
 • You will then be directed to the Beiwe welcome screen.
 
 ### Password
