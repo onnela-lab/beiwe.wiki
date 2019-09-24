@@ -12,7 +12,7 @@ Beiwe Service center download \'Beiwe,\' for open source download
 
 • To login, you will need to enter the password that you selected at the
 time when the application was installed and registered in the study at
-the clinic with the researcher. Then click "Login".
+the clinic with the researcher. If prompted for a server, enter studies.beiwe.org. Then click "Login".
 
 • You will then be directed to the Beiwe study screen.
 
