@@ -1,7 +1,7 @@
 Current Beiwe app versions:
 ---
 App Name  |   	OS|	App Version|	Downloadable from |	Notes
---- | --- | ---: | --- | ---
+--- | --- | ---: | --- | --- | --- |
 Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend
 Beiwe2 | iOS | 1.5 | Apple App Store | For open source users to connect to their own servers
 Beiwe | Android | 2.6.0 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend
