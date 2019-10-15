@@ -4,8 +4,8 @@ App Name  |   	OS|	App Version|	Downloadable from |	Notes
 --- | --- | ---: | --- | ---
 Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend
 Beiwe2 | iOS | 1.5 | Apple App Store | For open source users to connect to their own servers
-Beiwe | Android | 2.4.1 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend
-Beiwe2 | Android | 2.5 | Google Play Store | For open source users to connect to their own servers
+Beiwe | Android | 2.6.0 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend
+Beiwe2 | Android | 2.6.0 | Google Play Store | For open source users to connect to their own servers
 
 iOS
 ---
