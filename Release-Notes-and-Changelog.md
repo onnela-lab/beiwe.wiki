@@ -72,6 +72,12 @@ First Beiwe app release on iOS
 
 Android
 -------
+#### 9/6/19: Beiwe 2.6.0 Release
+Adds optional always-available surveys
+
+#### 6/27/19: Beiwe 2.5.1 Release
+Adds gyroscope sensor. 
+Sets minimum WiFi log frequency.
 
 #### 5/31/18: Beiwe 2.4.1 Release
 
