@@ -8,7 +8,7 @@ Here you can view data on a study-level by data stream or on a participant-level
 We suggest clicking on one data stream (ex: accelerometer) and checking that the data is uploading across all participants (this test study only has one active participant but you can see the other IDs below). You may notice that while each participant may not always have the same amount of data, it should be generally consistent on an individual level from day-to-day. From this level, you can see if there is a drop off of data or if data collection or upload has stopped for any specific participant.  
 ![](https://github.com/onnela-lab/beiwe/blob/master/images/study%20dashboard%20study%20level.png)
 
-If you do have a participant who has stopped uploading data or if you see it across the study, you can check on that individual participant by clicking on their Participant ID.
+If you do have a participant who has stopped uploading data or if you see data missing across the study, you can check on that individual participant by clicking on their Participant ID.
 ![](https://github.com/onnela-lab/beiwe/blob/master/images/study%20dashboard%20participant%20level.png)
 
 If you have data quality issues in your study for an individual participant, first follow the troubleshooting steps found here [Beiwe Data Troubleshooting](https://github.com/onnela-lab/beiwe/wiki/FAQs-and-Beiwe-Troubleshooting#why-arent-we-receiving-any-data).
