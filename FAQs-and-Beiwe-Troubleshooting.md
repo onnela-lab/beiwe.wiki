@@ -1,25 +1,4 @@
-### How easy/customizable are Beiwe surveys to configure and use?
-Surveys are very easy to set up in the Beiwe backend.  Beiwe supports five question types: Informational Text, Slider, Radio Button, Checkbox, Free Response (Numeric, single-line text, multi-line text). Beiwe also supports survey branching. The calendar for survey delivery is very basic – day/time is configurable for a survey via a pop-up time picker.  Three other configurable items are available for surveys:
-1.	Show survey immediately after registration. 
-2.	Randomize which questions are displayed each time the participant takes a survey. This also randomizes the order in which the questions are displayed. It also causes the survey to ignore all question display logic so that all questions have an equal chance of appearing.  How many questions are displayed of the total available questions is configurable.
-3.	Randomize without replacement, i.e., on each survey, only display questions that haven't appeared yet on a previous survey, until all questions have appeared in a survey, and then start over
-Note: Survey branching is not compatible with Beiwe's survey RANDOMIZE feature. Survey branching will be disabled if the RANDOMIZE option is enabled.
-
-### Why is our subject getting a "Can't Open File" error during installation?
-
-Sometimes Android saves the .apk file such that it can't be accessed on
-installation. To fix this access the file (beiwe.apk) directly from the
-phone's MY FILES folder if the application won't install from the
-"Downloads" folder. 
-
-My Files is found in different locations depending on phone model, here
-are some of the most common directions:
-
-1.  Apps \--\> My Files \--\> All Files \--\> Downloads
-2.  Apps \--\> Samsung \--\> My Files \--\> Download History 
-3.  My Files \--\> Installation files (APK) \--\> Beiwe
-
-### Why aren\'t we receiving any data?
+### Why aren't we receiving any data?
 
 #### Android
 
@@ -72,6 +51,28 @@ Notifications are likely turned off.  Check Settings \--\> Notifications
 \--\> Beiwe and ensure that notifications are enabled. For Beiwe iOS,
 notifications are not required to take surveys. The user can simply
 login to Beiwe and the surveys should be available.
+
+### How easy/customizable are Beiwe surveys to configure and use?
+Surveys are very easy to set up in the Beiwe backend.  Beiwe supports five question types: Informational Text, Slider, Radio Button, Checkbox, Free Response (Numeric, single-line text, multi-line text). Beiwe also supports survey branching. The calendar for survey delivery is very basic – day/time is configurable for a survey via a pop-up time picker.  Three other configurable items are available for surveys:
+1.	Show survey immediately after registration. 
+2.	Randomize which questions are displayed each time the participant takes a survey. This also randomizes the order in which the questions are displayed. It also causes the survey to ignore all question display logic so that all questions have an equal chance of appearing.  How many questions are displayed of the total available questions is configurable.
+3.	Randomize without replacement, i.e., on each survey, only display questions that haven't appeared yet on a previous survey, until all questions have appeared in a survey, and then start over
+Note: Survey branching is not compatible with Beiwe's survey RANDOMIZE feature. Survey branching will be disabled if the RANDOMIZE option is enabled.
+
+### Why is our subject getting a "Can't Open File" error during installation?
+
+Sometimes Android saves the .apk file such that it can't be accessed on
+installation. To fix this access the file (beiwe.apk) directly from the
+phone's MY FILES folder if the application won't install from the
+"Downloads" folder. 
+
+My Files is found in different locations depending on phone model, here
+are some of the most common directions:
+
+1.  Apps \--\> My Files \--\> All Files \--\> Downloads
+2.  Apps \--\> Samsung \--\> My Files \--\> Download History 
+3.  My Files \--\> Installation files (APK) \--\> Beiwe
+
 
 ### What is the procedure when our study is over?
 
