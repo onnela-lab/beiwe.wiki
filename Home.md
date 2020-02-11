@@ -10,6 +10,8 @@ This manual reviews types of data collected and security measures in place on th
 * [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website):
 This manual is for study staff to learn how to operate the Beiwe back end, set up surveys and enroll patients.
 
+* [**Data Quality Monitoring**](https://github.com/onnela-lab/beiwe/wiki/Data-Quality-Monitoring): Instructions on how to monitor your data quality. 
+
 * [**Beiwe App Participant Manual for Android**](https://github.com/onnela-lab/beiwe/wiki/Android-Beiwe-App-Participant-Manual):
 This manual is for the installation and use of the Beiwe Android app. 
 
