@@ -1,1 +1,1 @@
-![Data availability based on operating system](https://github.com/onnela-lab/beiwe/blob/master/images/700px-Types_of_data_collected.jpg)
+![Data availability based on operating system](https://github.com/onnela-lab/beiwe/blob/master/images/supported%20data%20streams.png)
