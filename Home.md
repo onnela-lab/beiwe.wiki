@@ -1,7 +1,7 @@
 Welcome to the beiwe wiki!
 # Beiwe Documentation
 
-* [**Digital phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
+* [**Digital Phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
 Some basic concepts and ideas.
 
 * [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security):
