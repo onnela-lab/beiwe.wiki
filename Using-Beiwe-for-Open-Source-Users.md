@@ -25,8 +25,6 @@ https://github.com/onnela-lab/beiwe-backend/issues/54#issuecomment-474930689
 
 [settings]: https://github.com/onnela-lab/beiwe/blob/master/images/Standard%20Passive%20Data%20Collection%20Settings.png "Beiwe sample study settings"
 
-https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG?dl=0
-
 Beiwe data collection is configurable in order to tailor it for your particular research. Study settings are configured in seconds. For example, sensors are configured for on/off intervals in seconds.  And, if you configure the upload data files frequency for 3600 seconds, data will be uploaded every hour from your study participants' phones.  
 
 Some items of note:
