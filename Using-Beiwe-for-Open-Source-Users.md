@@ -23,7 +23,7 @@ https://github.com/onnela-lab/beiwe-backend/issues/54#issuecomment-474930689
 
 ![Sample Study Settings][settings]
 
-[settings]: https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG "Beiwe sample study settings"
+[settings]: https://github.com/onnela-lab/beiwe/blob/master/images/Standard%20Passive%20Data%20Collection%20Settings.png "Beiwe sample study settings"
 
 https://www.dropbox.com/s/9dl47r43frkg8ia/Beiwe%20sample%20settings.PNG?dl=0
 
