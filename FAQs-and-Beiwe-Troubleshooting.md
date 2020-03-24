@@ -20,15 +20,15 @@ If there's no data from an iOS phone go through the following steps with the use
 
 #### Android
 
-Check Settings **>** Application Manager **>**Beiwe and ensure notifications are enabled.  Notifications must be turned on for Beiwe and are required for the survey to be present. The user must click on the actual notification to access the survey. Turning on Do Not Disturb is another form of disabling notifications. 
+Check Settings **>** Application Manager **>** Beiwe and ensure notifications are enabled.  Notifications must be turned on for Beiwe and are required for the survey to be present. The user must click on the actual notification to access the survey. Turning on Do Not Disturb is another form of disabling notifications. 
 
 #### iOS
 
 Notifications are likely turned off.  Check Settings **>** Notifications **>** Beiwe and ensure that notifications are enabled. For Beiwe iOS, notifications are not required to take surveys. The user can simply login to Beiwe and the surveys should be available.
 
 ### How easy/customizable are Beiwe surveys to configure and use?
-Surveys are very easy to set up in the Beiwe backend.  Beiwe supports five question types: 
-1. Informational Text, 2. Slider, 3. Radio Button, 4. Checkbox, 5. Free Response (Numeric, single-line text, multi-line text). 
+Surveys are very easy to set up in the Beiwe backend.  Beiwe supports five question types: Informational Text, Slider, Radio Button, Checkbox and Free Response (Numeric, single-line text, multi-line text). 
+
 Beiwe also supports survey branching. The calendar for survey delivery is very basic – day/time is configurable for a survey via a pop-up time picker.  Three other configurable items are available for surveys:
 1. Show survey immediately after registration. 
 2. Randomize which questions are displayed each time the participant takes a survey. This also randomizes the order in which the questions are displayed. It also causes the survey to ignore all question display logic so that all questions have an equal chance of appearing.  How many questions are displayed of the total available questions is configurable.
