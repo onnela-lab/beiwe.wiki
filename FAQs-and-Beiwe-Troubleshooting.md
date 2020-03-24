@@ -75,72 +75,46 @@ Other common problems are:
 
 ### What is the identifiers file?
 
-The Identifiers file is created when a Beiwe study participant is registered to a study. It contains information for troubleshooting, including: what kind of phone, operating system, version of Beiwe installed, registration date/time, etc. The identifiers file typically appears just once unless Beiwe is uninstalled/reinstalled and the study participant is re-enrolled or if the Beiwe participant gets a new phone during the study and enrolls in the study from the new phone. Download the file from the data download tab by entering tge date of installation, or
-before, and choose the patientID from the patients window and identifiers from data types. Note the phone model recorded for iOS users is hardware based. The iphone wiki for mapping \"model\" in the identifiers file to which iPhone a user has is" <https://www.theiphonewiki.com/wiki/Models> (The model number of a
-device is located in the Settings app on the \"General -\> About\" screen under \"Model\".)
+The Identifiers file is created when a Beiwe study participant is registered to a study. It contains information for troubleshooting, including: what kind of phone, operating system, version of Beiwe installed, registration date/time, etc. The identifiers file typically appears just once unless Beiwe is uninstalled/reinstalled and the study participant is re-enrolled or if the Beiwe participant gets a new phone during the study and enrolls in the study from the new phone. Download the file from the data download tab by choosing the patientID from the patients window and identifiers from data types (you do not need to specify a date range). Note the phone model recorded for iOS users is hardware based. 
 
 ### I just got a "Forbidden" error when downloading data
-This is the "catch all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Keys.
+This is the "catch-all" error. It's usually a sign that you put your Access or Security key in wrong or that Beiwe is having a network problem. If the problem persists, try resetting your Access and Security Keys.
 
 ### Is there an automated way to download data from the backend?  
 The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See [Using-mano](https://github.com/onnela-lab/beiwe/wiki/Using-mano) and the [**mano**](https://github.com/harvard-nrg/mano) library main page for instructions. 
 
 ### How much data can I download at once from the Beiwe "Data Download" tab?
 
-We recommend downloading 1GB of data or less at a time. If your computer times out or the download doesn't complete, try downloading less data. Note, while the amount of data collected depends on your study settings, the typical Onnela Lab study settings generates approximately 1GB of raw data per subject-month.
+We recommend downloading 1GB of data or less at a time. If your computer times out or the download doesn't complete, try downloading less data. Note, while the amount of data collected depends on your study settings, the typical Onnela Lab study settings generate approximately 1GB of raw data per subject-month.
 
 ### If Beiwe sends a participant a survey but the person doesn’t respond, how can we find the time the survey was sent?
-The iOS and Android Beiwe apps handle this information differently.  
+IOS and Android Beiwe apps handle this information differently.  
 
 Beiwe iOS reports this in the Survey Timings file.  The file includes the UTC time and the event column there reports “notified”, “present”, “unpresent”, “submit” or “expired”.  If you send a survey every Monday at 9am, for example, it will show this as “notified” at 9am Monday (or whenever it’s delivered).  If the subject never takes the survey, the following Monday at 9am it will post an “expired” event which will then be followed by the current Monday survey with a new “notified”.  Once the participant takes the survey, the event column reports “present” for each question in the survey and then “unpresent” when the participant moves on to the next question.  Finally, the event column reports “submitted” once a survey is submitted.
 
 On the other hand, the survey timings file for an Android user reports when a survey is opened by the participant:  
-1.53E+12	2018-05-31T17:25:53.397	Survey first rendered and displayed to user	zOV1tjt9EaaWForrnTHMnmhR
+1.53E+12 | 2018-05-31T17:25:53.397 | Survey first rendered and displayed to user zOV1tjt9EaaWForrnTHMnmhR
 
-However, when the Android app displays a survey notification on the phone (ie 9am Monday if on the same study), it doesn't log that event in a Survey Timings file.  Instead, it logs that event to the app_log file.  It's not very human-readable, but when the app showed a notification for a survey with the ID string EWQckZvokbnp63UJHHfhzhGT, it also wrote the following line to the app_log file:
+However, when the Android app displays a survey notification on the phone (for example, 9am Monday if on the same study), it doesn't log that event in a Survey Timings file.  Instead, it logs that event to the app_log file.  It's not very human-readable, but when the app showed a notification for a survey with the ID string EWQckZvokbnp63UJHHfhzhGT, it also wrote the following line to the app_log file:
 
 Received Broadcast: Intent { act=EWQckZvokbnp63UJHHfhzhGT flg=0x14 launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 } bqHint=1 (has extras) }
 
-### How do we analyse the Beiwe raw data? 
+### How do we analyze the Beiwe raw data? 
 
-A list of Beiwe summary statistics is here:  https://github.com/onnela-lab/beiwe/wiki/Summary-Statistics. 
-The available code for summary stats is here:  https://github.com/onnela-lab/Beiwe-Analysis. 
+A list of Beiwe summary statistics is found at [Summary Statistics](https://github.com/onnela-lab/beiwe/wiki/Summary-Statistics).
+The available code for summary stats is at [Beiwe Analysis]( https://github.com/onnela-lab/Beiwe-Analysis).  
 
-As an example, the following link is to the primary GPS summary script.
-
-https://github.com/onnela-lab/Beiwe-Analysis/blob/master/Processing/gps_summary_statistics_example_code.R
+As an example, the following link is to the primary [GPS summary script](https://github.com/onnela-lab/Beiwe-Analysis/blob/master/Processing/gps_summary_statistics_example_code.R).
 
 This script takes the raw downloaded GPS data from the Beiwe portal site, imputes missing location information, and then computes daily summary statistics. It is well commented, so this is a good place to start. 
 
-### Typical security questions for IRBs etc.
-
-1. What are Beiwe's rules for password complexity? 
-Currently supported for the web-based research portal:
-Passwords must be 8 characters or more and require all of the following:
-
-> *at least one lower case letter
-
-> *at least one upper case letter
-
-> *at least one numeric character
-
-> *at least one special character (! @ # $ % ^ [ ] etc.)
-
-2. Does the Web-based research portal timeout after 15 minutes of inactivity?
-The timeout is longer than 15 minutes.  However, once past the research portal login (access allows creation/editing of survey questions and patientIDs for your enrollees), there’s a 2nd security mechanism for downloading data. A 64 digit un/pw combo is required in order to be able to download the data which provides additional protection of patient data.  This is required since the data is encrypted on the server.  The 64 digit un/pw combo is required every time data is downloaded.  (The data, by the way is un-identifyable except for potentially GPS and voice recordings if you’re using those two data options.)
-
-3. Regarding the web-based research portal, will accounts be locked out after 5 invalid attempts?
-This is not currently implemented but it has been added to our feature request list. 
-
 ### Additional Questions - Onnela Lab Collaborators
 
-If you have additional questions that aren\'t addressed here, Onnela Lab collaborators can
-email Onnela Lab Research Coordinator, Kenzie Carlson at
-kcarlson\@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on phone, patient ID and study name. 
+If you have additional questions that aren't addressed here, Onnela Lab collaborators can
+email Onnela Lab Research Coordinator, Kenzie Carlson at kcarlson@hsph.harvard.edu. When emailing please provide the following information: phone type and brand, operating system type and number, GPS setting on phone, Wi-Fi setting on phone, notifications setting on the phone, patient ID and study name. 
 
-The Onnela Lab does not support the open source software but makes it available for your use. Some open source users have found support by using the github issues feature for questions in the appropriate github repository.
+The Onnela Lab does not support the open source software but makes it available for your use. Some open source users have found support by using the Github issues feature for questions in the appropriate Github repository.
 
 ## OPEN SOURCE Q&A
 
-Please see here:
-https://github.com/onnela-lab/beiwe/wiki/Using-Beiwe-for-Open-Source-Users
+Please see here [Using Beiwe for Open Source Users](https://github.com/onnela-lab/beiwe/wiki/Using-Beiwe-for-Open-Source-Users). 
