@@ -13,7 +13,7 @@ Mobile health (also, mHealth or m-health) is a broad category and can be defined
 ### Cost
 The digital phenotyping approach is incredibly cost effective and scalable. In the near future, we anticipate that one will be able to carry out digital phenotyping for as little as $1 per subject-year, which translates to about $75 per lifetime cost. It is important to point out that these are very early days for digital phenotyping in terms of technology, data, data analysis, and science. Phenotyping is often contrasted with genotyping. The first sequencing of the whole human genome cost roughly $2.7 billion in 2003, whereas in 2017, research-grade whole genome sequencing costs around $750. These numbers are certainly approximate, but they suggest that the life-time cost of smartphone-based digital phenotyping would be about 10% of the cost of sequencing.
 
-If you're interested in using Beiwe for your digital phenotyping research, Investigators worldwide have two different ways of using Beiwe in their studies.
+If you're interested in using Beiwe for your digital phenotyping research, investigators have two different ways of using Beiwe in their studies:
 
 1. **Beiwe Service Center.** For more information, see [Beiwe Service Center](https://www.hsph.harvard.edu/onnela-lab/beiwe-service-center/). 
 
