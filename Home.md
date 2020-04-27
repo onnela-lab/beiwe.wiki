@@ -7,7 +7,7 @@ Some basic concepts and ideas.
 * [**Beiwe Data Privacy and Security Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security):
 This manual reviews types of data collected and security measures in place on the Beiwe Research Platform.
 
-* [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Website):
+* [**Beiwe Research Administration Website Manual**](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Research-Administration-Manual):
 This manual is for study staff to learn how to operate the Beiwe back end, set up surveys and enroll patients.
 
 * [**Data Monitoring Using the Dashboard**](https://github.com/onnela-lab/beiwe/wiki/Monitoring-Data-Using-the-Dashboard): Instructions on how to monitor your data quality. 
