@@ -15,3 +15,14 @@ The timeout is longer than 15 minutes.  However, once past the research portal l
 
 ### Regarding the web-based research portal, will accounts be locked out after 5 invalid attempts?
 This is not currently implemented but it has been added to our feature request list.
+
+### Will members of the Onnela Lab have access to potentially identifiable information?
+
+The Onnela Lab IRB considers GPS data (which records geographical location of the smartphone) and audio recordings (in which a participant could mention personally identifiable information) to be two types of data that the Onnela Lab has access to that can potentially contain identifiable information. 
+
+In terms of traditional identifiable information (name, ID numbers, social security numbers, emails, birth dates, etc.), the Onnela Lab does not have access to any of this. 
+
+If your IRB is interested in the format of the data, this Github link may be helpful: [https://github.com/onnela-lab/beiwe/wiki/Passive-Data ](Passive data)
+
+And there is more information on data security here: [Beiwe data privacy and security](https://github.com/onnela-lab/beiwe/wiki/Beiwe-Data-Privacy-and-Security)
+
