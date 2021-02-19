@@ -1,14 +1,21 @@
 Current Beiwe app versions:
 ---
-App Name  |   	OS|	App Version|	Downloadable from |	Server    |    Notes      |
+App Name  |   	OS|	App Version|	Downloadable from |	Server    |    Supported OS      |
 --- | --- | ---: | --- | --- | --- |
-Beiwe | iOS | 1.3 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend
-Beiwe2 | iOS | 1.5 | Apple App Store | For open source users to connect to their own servers
-Beiwe | Android | 2.6.0 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend
-Beiwe2 | Android | 2.6.0 | Google Play Store | For open source users to connect to their own servers
+Beiwe | iOS | 1.7.0 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend | iOS 12 and above 
+Beiwe2 | iOS | 1.7.0 | Apple App Store | For open source users to connect to their own servers | iOS 12 and above 
+Beiwe | Android | 3.0.1 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend | Android 4.1 and above
+Beiwe2 | Android | 3.0.1 | Google Play Store | For open source users to connect to their own servers | Android 4.1 and above
 
 iOS
 ---
+#### 2/19/21: Beiwe 1.7.0 Release
+Supports iOS 12 and above 
+
+Implements new survey scheduling system 
+
+Other misc fixes and enhancements 
+
 #### 12/18/17: Beiwe 1.3 Release
 
 iOS 11 is now supported
@@ -32,7 +39,7 @@ process remains the same with the exception that users must choose
 
 -Beiwe was updated to support iOS version 11.  Some changes in Version
 11 include a new option for Location Services.  When study participants
-enrolls, iOS options offered for location services are "Never", "While
+enroll, iOS options offered for location services are "Never", "While
 Using the App", and "Always".   **"Always" must be chosen for Beiwe to
 work properly.** 
 
@@ -72,6 +79,13 @@ First Beiwe app release on iOS
 
 Android
 -------
+#### 2/19/21: Beiwe 3.0.1
+Supports Android 4.1 and above
+
+Implements new survey scheduling system 
+
+Other misc fixes and enhancements 
+
 #### 9/6/19: Beiwe 2.6.0 Release
 Adds optional always-available surveys
 
