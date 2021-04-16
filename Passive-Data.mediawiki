@@ -77,6 +77,40 @@ The app records when the participant turns on or off the phone's screen. For iOS
 
 === Identifiers ===
 The identifiers file is created when a study participant enrolls in a study. The file only appears in the data on the day of enrollment. If for any reason a study participant un-enrolls/re-enrolls in the study (ie they get a new phone) a new identifiers file will be created. This file includes the patient_id, phone number and MAC (if available), device OS type and version, phone manufacturer and model and Beiwe version.
+
+{| class="wikitable" 
+|+Updated Android Identifier File
+! timestamp
+! UTC time
+! patient_id
+! MAC
+! phone_number
+! device_id
+! device_os
+! os_version
+! product
+! brand
+! hardware_id
+! manufacturer
+! model
+! 
+|- style="font-weight:bold;"
+| style="background-color:#D4D4D4; font-weight:normal;" | <br />1617916351000
+| <br />2021-04-08T21:12:31.000
+| <br />xsivxe9u
+| <br />-uJZmeWcsTkmCTWBjmqggyWVeWAAK2d5SYJSE7Et8LMhRAim1KCd_7CjF4j6esZf2tEuwrKea5x9T8C0FLSe-w==
+| <br />iHTAfHe9wxdjJnBaKb7T4LvGseyZw8nYX9tqCczU15FH0ouYbQTyGNoLV5FZ5WR-SeO6xXLWAucXBeEvhdBbWQ==
+| <br />0o3HT7OFSgicoFKFvX8EOW2U-fDrLBhoszZ68aK1qTk=
+| <br />Android
+| <br />9
+| <br />cv1s_g
+| <br />lge
+| <br />cv1s
+| <br />LGE
+| <br />LM-X220
+| <br />googlePlayStore-3.0.3
+|}
+
 {| class="wikitable"
 |+Android Identifier File
 |timestamp
