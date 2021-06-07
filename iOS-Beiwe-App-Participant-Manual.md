@@ -1,12 +1,12 @@
-#### Download
+#### Download and Registration
 
-Beiwe for the iPhone is available from Apple's App Store. To download,
-search for Beiwe in the App Store, click the download icon, and enter
-apple ID password if prompted. Click open to begin the permissions and
-optional Consent process. When searching for Beiwe, there will be two
-versions \'Beiwe\' and \'Beiwe2,\'for Onnela Lab Collaborations and
-Beiwe Service center download \'Beiwe,\' for open source download
-\'Beiwe2.\' They are both free downloads.
+Beiwe for the iPhone is available from Apple's App Store. To download, search for Beiwe in the App Store, click the download icon, and enter apple ID password if prompted. Click open to begin the permissions and optional consent process. When searching for Beiwe, there will be two versions 'Beiwe' and 'Beiwe2,’ choose Beiwe. 
+
+To register, you will need to enter the username and password assigned to you and then enter a password of your own choosing. Your password only needs to be 6 characters long and does not require any special characters. 
+When you log in, you will be prompted for a permanent password and to verify it. You will also be prompted to enter two phone numbers – Primary Researcher phone number and Research Assistant phone number. You will get these numbers from your site coordinator. 
+
+After you have registered, you will need to grant Beiwe permissions to send notifications and access your location. When prompted, give the app permission to send notifications. You will also be asked for access to your location, when registering, select ‘While using the app.” Then, log into your settings, go to Beiwe, and give Beiwe your permission to ‘always’ access your location there. **This is imperative for the Beiwe app to work. **
+
 
 #### Login
 
