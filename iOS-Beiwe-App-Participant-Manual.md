@@ -36,22 +36,7 @@ will remember.
 
 #### Completing Surveys
 
-• You will be notified of surveys in Beiwe in one of three ways.
-
--   A number will appear in the upper right hand corner of the Beiwe app
-    icon indicating that one or more surveys are waiting,
--   Your login screen will indicate that one or more surveys are waiting
-    for you, or
--   The Apple Notifications screen will list Beiwe surveys waiting for
-    completion.
-
-• Complete awaiting surveys by clicking on them after logging into the
-Beiwe app.
-
-• Alternatively, you can click on the Beiwe survey notifications on your
-login screen or in the Apple Notification screen. When you click on the
-notification, you will be directed the Login screen. Enter your password
-to access the survey(s).
+• You will be notified of surveys in Beiwe by a push notification, to access the survey you must click on this notification which will then load the survey into the app. 
 
 • Beiwe notifications will remain in your Notifications screen until the
 surveys are complete. In case you are not able to do the survey
@@ -64,8 +49,7 @@ be notified that there are no additional surveys at this time.
 
 #### Audio Surveys
 
-Complete audio surveys by clicking on them after logging into the Beiwe
-app. Audio surveys will prompt you to discuss a topic for a period of
+Complete audio surveys by clicking on the notification.  Audio surveys will prompt you to discuss a topic for a period of
 time.
 
 • When you are ready, please press 'Record' and speak for about 2
