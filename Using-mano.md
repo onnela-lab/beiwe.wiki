@@ -1,4 +1,7 @@
-The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See the [**mano**](https://github.com/harvard-nrg/mano) library main page for more instructions. 
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Using-mano](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Using-mano)
+
+
+The `mano` library lets you write applications that interact with the Beiwe Research Platform. You can request lists of studies, users, device settings, and download files (with or without encryption). See the [**mano**](https://github.com/harvard-nrg/mano) library main page for more instructions.
 
 To use the library you need to set up a virtual Python environment. The instructions below are for getting this up and running on Mac OSX and Python 3.
 

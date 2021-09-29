@@ -1,3 +1,5 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Digital-phenotyping](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Digital-phenotyping)
+
 ### Definition
 Digital phenotyping is the “moment-by-moment quantification of the individual-level human phenotype ''in situ'' using data from personal digital devices,” in particular smartphones. This is our definition of the concept and it highlights some of the important aspects of digital phenotyping, such as using existing personal devices rather than introducing additional instrumentation. To truly leverage moment-by-moment data collected ''in situ'', in the wild, one must rely on the use of passive data, i.e., smartphone sensor and usage data.
 
@@ -15,6 +17,6 @@ The digital phenotyping approach is incredibly cost effective and scalable. In t
 
 If you're interested in using Beiwe for your digital phenotyping research, investigators have two different ways of using Beiwe in their studies:
 
-1. **Beiwe Service Center.** For more information, see [Beiwe Service Center](https://www.hsph.harvard.edu/onnela-lab/beiwe-service-center/). 
+1. **Beiwe Service Center.** For more information, see [Beiwe Service Center](https://www.hsph.harvard.edu/onnela-lab/beiwe-service-center/).
 
 2. **Beiwe Open Source.** The Beiwe research platform source code is available to investigators worldwide for free on [Github](https://github.com/onnela-lab) under the permissive 3-clause BSD open source license. Under this model, individuals or institutions interested in using Beiwe will set up their own AWS account and then deploy Beiwe using one of two different ways ([single server deployment vs. server cluster deployment](https://github.com/onnela-lab/beiwe-backend/wiki/Deployment-instructions)). The Beiwe apps, named Beiwe2 for open source users, are available for free on Apple’s App Store and Google’s Play Store. In this model, the investigators using the open source version would naturally be responsible for all expenses.

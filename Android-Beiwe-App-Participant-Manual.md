@@ -1,3 +1,5 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Android-Beiwe-App-Participant-Manual](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Android-Beiwe-App-Participant-Manual)
+
 ### Download
 
 To install and register on an Android phone open a mobile browser on the

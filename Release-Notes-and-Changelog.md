@@ -1,20 +1,23 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Release-Notes-and-Changelog](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Release-Notes-and-Changelog)
+
+
 Current Beiwe app versions:
 ---
 App Name  |   	OS|	App Version|	Downloadable from |	Server    |    Supported OS      |
 --- | --- | ---: | --- | --- | --- |
-Beiwe | iOS | 1.7.0 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend | iOS 12 and above 
-Beiwe2 | iOS | 1.7.0 | Apple App Store | For open source users to connect to their own servers | iOS 12 and above 
+Beiwe | iOS | 1.7.0 | Apple App Store | Automatically connects study participants to Onnela Lab Beiwe backend | iOS 12 and above
+Beiwe2 | iOS | 1.7.0 | Apple App Store | For open source users to connect to their own servers | iOS 12 and above
 Beiwe | Android | 3.0.1 | https://studies.beiwe.org/download | Automatically connects study participants to Onnela Lab Beiwe backend | Android 4.1 and above
 Beiwe2 | Android | 3.0.1 | Google Play Store | For open source users to connect to their own servers | Android 4.1 and above
 
 iOS
 ---
 #### 2/19/21: Beiwe 1.7.0 Release
-Supports iOS 12 and above 
+Supports iOS 12 and above
 
-Implements new survey scheduling system 
+Implements new survey scheduling system
 
-Other misc fixes and enhancements 
+Other misc fixes and enhancements
 
 #### 12/18/17: Beiwe 1.3 Release
 
@@ -35,16 +38,16 @@ phones.  No action is required.  This should be transparent to your
 users and to your Beiwe study.   New participants will automatically
 download this new version of Beiwe from the app store.  The registration
 process remains the same with the exception that users must choose
-\"ALWAYS\" when prompted for location services. 
+\"ALWAYS\" when prompted for location services.
 
 -Beiwe was updated to support iOS version 11.  Some changes in Version
 11 include a new option for Location Services.  When study participants
 enroll, iOS options offered for location services are "Never", "While
 Using the App", and "Always".   **"Always" must be chosen for Beiwe to
-work properly.** 
+work properly.**
 
 -Beiwe was updated such that when a corrupt data file is seen, it will
-throw out just that file and not all the data from that batch. 
+throw out just that file and not all the data from that batch.
 
 -an iOS\_Log has been added similar to the Android app\_log which notes
 when data collection starts/stops along with other Beiwe and phone
@@ -52,7 +55,7 @@ activities.  This log may be used for data analysis or for
 troubleshooting any problems seen with Beiwe on particular phones.  As
 phones become more complex and sophisticated and users accordingly
 adjust their behaviors and preferences in their phone usage, Beiwe's
-ability to collect data may be affected.   
+ability to collect data may be affected.
 
 -9.0 will be the minimum iOS Version supported by the Beiwe app. If a
 study participant is running an older version of iOS, the current
@@ -82,15 +85,15 @@ Android
 #### 2/19/21: Beiwe 3.0.1
 Supports Android 4.1 and above
 
-Implements new survey scheduling system 
+Implements new survey scheduling system
 
-Other misc fixes and enhancements 
+Other misc fixes and enhancements
 
 #### 9/6/19: Beiwe 2.6.0 Release
 Adds optional always-available surveys
 
 #### 6/27/19: Beiwe 2.5.1 Release
-Adds gyroscope sensor. 
+Adds gyroscope sensor.
 Sets minimum WiFi log frequency.
 
 #### 5/31/18: Beiwe 2.4.1 Release
@@ -187,7 +190,7 @@ Install and the update is complete.
 \'\'\'12/14/17 Beiwe 2.2.3 - Two Bug Fixes \'\'\'
 
 The new release name/number is Beiwe 2.2.3.   This is the standard
-release that will download from studies.beiwe.org/download.  
+release that will download from studies.beiwe.org/download.
 
 If you have research projects in progress, your study participants will
 be unaffected by this release as we do not automatically update the
@@ -195,7 +198,7 @@ app.  Your study participants will continue to run on the previous
 release, the 2.1.3 Beiwe app version.   If you are in the midst of
 enrolling study participants and some of your cohort are on the 2.1.3
 version while others are on the new 2.2.3 version, the data will remain
-unchanged so this will be transparent for your study.     
+unchanged so this will be transparent for your study.
 
 If your study participant is running Android 7 and is prone to deleting
 the survey notifications then you may want them to upgrade to Beiwe
@@ -203,7 +206,7 @@ the survey notifications then you may want them to upgrade to Beiwe
 browser and the app will download automatically.  The user will be
 prompted "Do you want to install an update to this existing
 application?"  Choose Yes, Open and Install and the update is
-complete.  
+complete.
 
 Android 7 has a new feature that puts all the Beiwe notifications into a
 folder in the notifications window. You need to click on the folder
@@ -214,17 +217,17 @@ Beiwe notifications.  In the past, all Beiwe notifications were
 permanent (could not be cleared) until the survey was taken.  We have
 fixed this problem in the new version of the app. Beiwe notifications
 are not collected in a folder and are not cleared until the survey
-associated with the notification is taken. 
+associated with the notification is taken.
 
 Beiwe was not showing all sent and received SMS and MMS messages.  This
-problem has been resolved. 
+problem has been resolved.
 
 #### 3/15/17: Beiwe 2.1.3
 
 New feature: Beiwe now supports survey branching
 
 Bug Fix: Fixed a bug in the error reporting code that could cause Beiwe
-to crash. 
+to crash.
 
 Bug Fix: Fixed issue in which extremely slow network behavior could
 cause Beiwe to enter a non-responsive state when trying to upload data.
@@ -253,7 +256,7 @@ Data Stream Changes
 
 GPS now provides additional information in the app log about the
 availability and quality of GPS data at the start of each recording
-session. 
+session.
 
 WiFi now provides additional information in the app log if WiFi is
 disabled on the device when a scan is triggered.
@@ -299,12 +302,12 @@ Feature: Android 6 Doze feature behavior is well defined, and the Power
 State data stream now includes a log for that feature.
 
 Feature: Enhanced (uncompressed) audio surveys have been introduced, as
-well as additional controls over regular audio surveys. 
+well as additional controls over regular audio surveys.
 
 Feature: There is a new device setting that allows Beiwe to upload data
 over the cellular connection.
 
-Fixed: Audio survey files now provide a survey ID when uploaded. 
+Fixed: Audio survey files now provide a survey ID when uploaded.
 
 Data Stream Changes
 
@@ -330,9 +333,9 @@ determine if this affects you:
 Power State
 
 -   Android 6.0+ now reports when the device enters and leaves Doze mode
-    in the Power State data stream. 
+    in the Power State data stream.
 -   Android 5.0+ now reports when the device enters and leaves
-    Android\'s Power Save mode in the Power State data stream. 
+    Android\'s Power Save mode in the Power State data stream.
 
 Other Changes
 
@@ -365,7 +368,7 @@ encounters a bug that would cause it to crash it, instead creates a
 crash report. Beiwe then restarts itself so that background data
 gathering and functionality are not significantly interrupted. This
 crash report will be uploaded to the Beiwe server during the next upload
-operation. 
+operation.
 
 Behavior: Because Beiwe now automatically restarts itself, users will no
 longer receive a notification that Beiwe has stopped working. If the
@@ -389,7 +392,7 @@ Survey Questions feature.
 Beiwe2 Apps
 -----------
 
-Beiwe2 apps were released for open source users and now are available on the Apple App Store for iOS study participants and Google Play Store for Android study participants.  The only difference in the Beiwe and Beiwe2 apps should be that Beiwe2 apps add a new `Study Server` field on the registration screen so that open source users can connect the study participant to their own server. 
+Beiwe2 apps were released for open source users and now are available on the Apple App Store for iOS study participants and Google Play Store for Android study participants.  The only difference in the Beiwe and Beiwe2 apps should be that Beiwe2 apps add a new `Study Server` field on the registration screen so that open source users can connect the study participant to their own server.
 
 ### iOS
 #### 1/7/19: Beiwe2 1.5.0 Release
@@ -398,7 +401,7 @@ New feature allows researchers to enable GPS fuzzing to conceal participants act
 
 Studies can now be configured to remove the "Call My Clinician" and "Call Research Assistant" from the app
 
-#### 12/18/17: Beiwe2 1.3.0 Release 
+#### 12/18/17: Beiwe2 1.3.0 Release
 
 First Beiwe2 release on the Apple App Store.  Please see information above for Beiwe 1.30.0 release
 
@@ -420,15 +423,15 @@ Added two new toggles to the App Settings page for when new studies are created 
 * enable or remove the "Call My Clinician" button and the "Call Research Assistant" button (on the Forgot Password screen) from apps for a study.  The default (which would be applied to all current studies) is to enable these buttons (no change to the current app).
 * enable a Fuzz GPS feature so when a phone enrolls in a study the GPS data is anonymized and the study participants actual GPS location is concealed. The Fuzz GPS feature generates a random latitude offset and a random longitude offset.  Then, any time it records GPS coordinates, it adds these constant offsets. This means that for any study participant, you still have their complete movement trace, but you don't know their actual starting point (or true coordinates at any time). The random longitude offset can be anywhere between -180 and +180 degrees. The random latitude offset can be anywhere between -1 and +1 degree. Fuzz GPS is disabled by default (and disabled for all current studies that don't have the toggle). If Fuzz GPS is off, there's no change in how phones record GPS data. If Fuzz GPS is on for a study, GPS coordinates are anonymized.
 
-#### 10/30/18: SSH key warning resolved, Beiwe cluster deployment launch script fix 
+#### 10/30/18: SSH key warning resolved, Beiwe cluster deployment launch script fix
 
-An unused SSH key initiated a github warning in the beiwe-backend repo so this was addressed. GitHub automatically deactivated the SSH key. 
+An unused SSH key initiated a github warning in the beiwe-backend repo so this was addressed. GitHub automatically deactivated the SSH key.
 
 The SSH key was included in the beiwe-backend repo as part of the launch script for setting up a Beiwe cluster deployment. That key only gave someone permission to copy the beiwe-backend repository.  Since the repository is now public and you no longer need a key to copy the code, the SSH key was removed from the cluster deployment launch script.  Note that the key still exists in the repository's Git history, even though it's not in the current version of the code.  The launch script was updated to run without the key.
 
 Several other updates were made in the cluster deployment script so it runs to completion and properly sets up the cluster deployment, including:
 1. Fixed the failure to find a Postgres RDS database (https://github.com/onnela-lab/beiwe-backend/issues/42).  This issue arose because AWS added more database types since we first wrote the launch script.
-2. Fixed an issue which had prevented the Celery task queue from properly running the data batching process (which prevents raw data from being available for download).  
+2. Fixed an issue which had prevented the Celery task queue from properly running the data batching process (which prevents raw data from being available for download).
 3. Fixed several other minor configuration problems and improved the testing framework for the cluster deployment launch script, which should make it significantly faster for to maintain.
 
 #### 5/31/18: Beiwe Release

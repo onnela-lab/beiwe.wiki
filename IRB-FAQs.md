@@ -1,4 +1,7 @@
-### What are Beiwe's rules for password complexity? 
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated IRB-FAQs](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-IRB-FAQs)
+
+
+### What are Beiwe's rules for password complexity?
 Currently supported for the web-based research portal:
 Passwords must be 8 characters or more and require all of the following:
 
@@ -18,9 +21,9 @@ This is not currently implemented but it has been added to our feature request l
 
 ### Will members of the Onnela Lab have access to potentially identifiable information?
 
-The Onnela Lab IRB considers GPS data (which records geographical location of the smartphone) and audio recordings (in which a participant could mention personally identifiable information) to be two types of data that the Onnela Lab has access to that can potentially contain identifiable information. 
+The Onnela Lab IRB considers GPS data (which records geographical location of the smartphone) and audio recordings (in which a participant could mention personally identifiable information) to be two types of data that the Onnela Lab has access to that can potentially contain identifiable information.
 
-In terms of traditional identifiable information (name, ID numbers, social security numbers, emails, birth dates, etc.), the Onnela Lab does not have access to any of this. 
+In terms of traditional identifiable information (name, ID numbers, social security numbers, emails, birth dates, etc.), the Onnela Lab does not have access to any of this.
 
 If your IRB is interested in the format of the data, this Github link may be helpful: [https://github.com/onnela-lab/beiwe/wiki/Passive-Data ](Passive data)
 

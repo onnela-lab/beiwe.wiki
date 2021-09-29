@@ -1,7 +1,10 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Summary-Statistics](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Summary-Statistics)
+
+
 {| class="wikitable sortable"
 !Domain
 !Variable Name
-!Description of Variable 
+!Description of Variable
 |'''Description of What it Measures'''
 |-
 |[[Passive Data|GPS]]

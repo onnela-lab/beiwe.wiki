@@ -1,3 +1,6 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Beiwe-Research-Administration-Manual](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Beiwe-Research-Administration-Manual)
+
+
 As a Research Collaborator you have the ability to do the following
 tasks through the study portal website:
 
@@ -213,7 +216,7 @@ Adding Participants to Your Study
 ---------------------------------
 
 Research collaborators will enroll new participants in the study by
-creating and assigning Beiwe Patient IDs.You have the option to create on new patient ID or many. 
+creating and assigning Beiwe Patient IDs.You have the option to create on new patient ID or many.
 
 **To create one patient ID:**
 1. Click the **"Add New Patient"** button on the study screen, and a new 8-character Beiwe ID and temporary password will be generated at the top of the screen.
@@ -253,9 +256,9 @@ your saved credentials.
 
 ### Download Data Tab
 
-Log into the Beiwe backend. Under the Download Data tab, choose Download Raw/Chunked 
-Data and enter your access key and secret key and select the study, patient ID, 
-data streams, and date ranges desired. Use CtrA (control all) to select all data types 
+Log into the Beiwe backend. Under the Download Data tab, choose Download Raw/Chunked
+Data and enter your access key and secret key and select the study, patient ID,
+data streams, and date ranges desired. Use CtrA (control all) to select all data types
 for a particular patient ID. The End Date and Time will default to the current date if not
 entered.
 

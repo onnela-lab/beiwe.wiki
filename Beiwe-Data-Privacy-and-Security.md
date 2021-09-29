@@ -1,3 +1,6 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Beiwe-Data-Privacy-and-Security](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Beiwe-Data-Privacy-and-Security)
+
+
 Key security aspects of the Beiwe Research Platform
 ---------------------------------------------------
 
@@ -14,14 +17,14 @@ Key security aspects of the Beiwe Research Platform
     form.
 -   Audio recordings (voice surveys) will be encrypted once recording is
     complete.
--   Indirect identifiers (telephone numbers and MAC addresses) are 
+-   Indirect identifiers (telephone numbers and MAC addresses) are
     permanently anonymized using industry recognized encryption techniques
     which renders all data unidentifiable.
--   No identifiable data will be stored on the mobile device. All identifiers 
-    are rendered innocuous using an encryption scheme whereby every phone 
+-   No identifiable data will be stored on the mobile device. All identifiers
+    are rendered innocuous using an encryption scheme whereby every phone
     generates its own unique cryptographic code during the Beiwe registration
     process, and then uses that code to permanently encrypt the phone numbers
-    and MAC addresses if configured to be collected by Beiwe. 
+    and MAC addresses if configured to be collected by Beiwe.
 
 Types of Data Collected
 -----------------------
@@ -38,7 +41,7 @@ generation, such as surveys and audio samples.
 
 ### [Supported Data Streams](https://github.com/onnela-lab/beiwe/wiki/Supported-Data-Streams)
 
- 
+
 
 Data Anonymity
 --------------
@@ -52,7 +55,7 @@ connected only to that ID.
 ### Other Data Anonymity
 
 If collected, these four types of data are encrypted by Beiwe using the
-industry-standard PBKDF2 protocol and SHA-256 algorithm to permanently 
+industry-standard PBKDF2 protocol and SHA-256 algorithm to permanently
 anonymize the data by replacing them with surrogate keys.:
 
 -   Phone numbers of incoming and outgoing phone calls
@@ -63,7 +66,7 @@ anonymize the data by replacing them with surrogate keys.:
 Encrypting these data means that each phone number and MAC address gets
 turned into a string of 88-character random numbers and letters, but a
 certain phone number always gets transformed into the same random
-string. 
+string.
 
 Imagine that participant D4MAAW called the phone number 617-123-4567
 once on Monday, and then received two calls from that same phone number
@@ -79,16 +82,16 @@ room at 10am every morning, Monday through Friday, but the data would
 not reveal the actual MAC address of the router.
 
 During installation, the Beiwe app generates its own encryption key, which
-is never  uploaded to the server making it theoretically impossible to 
-reveal the original phone numbers or MAC addresses. If you had access to 
-someone's phone, you could steal that person's key and potentially reveal 
+is never  uploaded to the server making it theoretically impossible to
+reveal the original phone numbers or MAC addresses. If you had access to
+someone's phone, you could steal that person's key and potentially reveal
 data for them alone, but if you stole someone's phone, you'd be able to read
-their call logs directly from the phone without Beiwe anyway. The surrogate 
-key mapping is not just different on every phone, it is also different for 
+their call logs directly from the phone without Beiwe anyway. The surrogate
+key mapping is not just different on every phone, it is also different for
 one participant if that participant uninstalled and then reinstalled the app
 (because the phone would lose the encryption key when the app is uninstalled).
-Importantly, it is impossible to undo the encryption without knowing the 
-attributes of the generated encryption key which ensures that identifying 
+Importantly, it is impossible to undo the encryption without knowing the
+attributes of the generated encryption key which ensures that identifying
 information remains secure. As such, this data is not directly identifiable.
 
 ### Potential Gaps in Data Anonymity
@@ -108,14 +111,14 @@ from a study if desired if it is not part of the research question.
 
 Two new features were added to Beiwe to enable use of GPS data without
 viewing the actual Lat/Long coordinates:
-1. When setting up a study, configure it as a "production study".  Then 
-researchers will only be able to download processed data output from the 
-Data Analysis Pipeline. This setting is higher security. 
-2. The Fuzz GPS feature is a toggle in a Beiwe study's App Settings. If 
+1. When setting up a study, configure it as a "production study".  Then
+researchers will only be able to download processed data output from the
+Data Analysis Pipeline. This setting is higher security.
+2. The Fuzz GPS feature is a toggle in a Beiwe study's App Settings. If
 Fuzz GPS is on for a study, random latitude and longitude offsets are added
-to the GPS coordinates. This means that for any study participant, you 
-still have their complete movement trace, but you don't know their actual 
-starting point or true coordinates at any time.  
+to the GPS coordinates. This means that for any study participant, you
+still have their complete movement trace, but you don't know their actual
+starting point or true coordinates at any time.
 
 The app's voice recording feature does not ask for any identifiable
 information, but it is conceivable that, in the course of describing

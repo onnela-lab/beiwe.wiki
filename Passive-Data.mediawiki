@@ -1,3 +1,6 @@
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Passive-Data](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Passive-Data)
+
+
 
 === Accelerometer Data ===
 The app records the phone's accelerometer data, which indicate movement of the phone and can be used as an estimate of how long a participant sat still, when a participant was walking, how many steps the participant took while walking, etc.
@@ -36,7 +39,7 @@ The Beiwe app can record the phone's GPS location in latitude and longitude, as 
 |}
 
 === Power State ===
-Apple iOS: Beiwe reports when the participant’s phone screen is locked/unlocked and if the phone is charging, unplugged, the percentage level of available battery, when the battery is full or if there is an unknown charging state. 
+Apple iOS: Beiwe reports when the participant’s phone screen is locked/unlocked and if the phone is charging, unplugged, the percentage level of available battery, when the battery is full or if there is an unknown charging state.
 
 Android: Beiwe reports screen on/off. Researchers can use Power State data to infer phone usage and if missing data is related to a depleted battery.
 {| class="wikitable"
@@ -78,7 +81,7 @@ The app records when the participant turns on or off the phone's screen. For iOS
 === Identifiers ===
 The identifiers file is created when a study participant enrolls in a study. The file only appears in the data on the day of enrollment. If for any reason a study participant un-enrolls/re-enrolls in the study (ie they get a new phone) a new identifiers file will be created. This file includes the patient_id, phone number and MAC (if available), device OS type and version, phone manufacturer and model and Beiwe version.
 
-{| class="wikitable" 
+{| class="wikitable"
 |+Updated Android Identifier File
 ! timestamp
 ! UTC time
@@ -93,7 +96,7 @@ The identifiers file is created when a study participant enrolls in a study. The
 ! hardware_id
 ! manufacturer
 ! model
-! 
+!
 |- style="font-weight:bold;"
 | style="background-color:#D4D4D4; font-weight:normal;" | <br />1617916351000
 | <br />2021-04-08T21:12:31.000
