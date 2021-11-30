@@ -1,4 +1,4 @@
-This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Landing Page](https://github.com/onnela-lab/beiwe-backend/wiki/[Researchers]-Home)
+This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Landing Page](https://github.com/onnela-lab/beiwe-backend/wiki)
 
 
 testing...
