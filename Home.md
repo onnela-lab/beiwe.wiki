@@ -1,8 +1,10 @@
-This Wiki Has Moved and this page is probably out of date. You can find the new wiki page here: [Updated Landing Page](https://github.com/onnela-lab/beiwe-backend/wiki)
+# This Wiki Has Moved
+Please go to (https://github.com/onnela-lab/beiwe-backend/wiki)
 
+This wiki is empty, only links to the new wiki are provided. If you have any bookmarks to this page please update them.
 
-testing...
-Welcome to the beiwe wiki!
+This wiki may be deleted without warning at any time
+
 # Beiwe Documentation
 
 * [**Digital Phenotyping**](https://github.com/onnela-lab/beiwe/wiki/Digital-phenotyping):
